@@ -1,0 +1,39 @@
+name: Update PQC tracker data
+
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/update-data.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pqc-tracker-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: TRACKER_OUTPUT_DIR="$GITHUB_WORKSPACE/data" npm run tracker:export
+      - name: Commit and push data
+        run: |
+          git config user.name bungabungawoda
+          git config user.email bungabungawoda@163.com
+          git add -- data/latest.json data/history
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "data: update PQC tracker for $(TZ=Asia/Shanghai date +%F)"
+          git push

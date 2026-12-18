@@ -1,0 +1,226 @@
+[
+  {
+    "id": "tencent",
+    "slug": "tencent",
+    "name": "腾讯",
+    "name_en": "Tencent",
+    "hostname": "tencent.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "alibaba",
+    "slug": "alibaba",
+    "name": "阿里巴巴集团",
+    "name_en": "Alibaba Group",
+    "hostname": "alibabagroup.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "bytedance",
+    "slug": "bytedance",
+    "name": "字节跳动",
+    "name_en": "ByteDance",
+    "hostname": "bytedance.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "baidu",
+    "slug": "baidu",
+    "name": "百度",
+    "name_en": "Baidu",
+    "hostname": "baidu.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "jd",
+    "slug": "jd",
+    "name": "京东",
+    "name_en": "JD.com",
+    "hostname": "jd.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "meituan",
+    "slug": "meituan",
+    "name": "美团",
+    "name_en": "Meituan",
+    "hostname": "meituan.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "netease",
+    "slug": "netease",
+    "name": "网易",
+    "name_en": "NetEase",
+    "hostname": "netease.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "google",
+    "slug": "google",
+    "name": "Google",
+    "name_en": "Google",
+    "hostname": "google.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "microsoft",
+    "slug": "microsoft",
+    "name": "Microsoft",
+    "name_en": "Microsoft",
+    "hostname": "microsoft.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "apple",
+    "slug": "apple",
+    "name": "Apple",
+    "name_en": "Apple",
+    "hostname": "apple.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "amazon",
+    "slug": "amazon",
+    "name": "Amazon",
+    "name_en": "Amazon",
+    "hostname": "amazon.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "meta",
+    "slug": "meta",
+    "name": "Meta",
+    "name_en": "Meta",
+    "hostname": "meta.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "netflix",
+    "slug": "netflix",
+    "name": "Netflix",
+    "name_en": "Netflix",
+    "hostname": "netflix.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "github",
+    "slug": "github",
+    "name": "GitHub",
+    "name_en": "GitHub",
+    "hostname": "github.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "alibaba-cloud",
+    "slug": "alibaba-cloud",
+    "name": "阿里云",
+    "name_en": "Alibaba Cloud",
+    "hostname": "alibabacloud.com",
+    "category": "ai-cloud"
+  },
+  {
+    "id": "tencent-cloud",
+    "slug": "tencent-cloud",
+    "name": "腾讯云",
+    "name_en": "Tencent Cloud",
+    "hostname": "cloud.tencent.com",
+    "category": "ai-cloud"
+  },
+  {
+    "id": "huawei-cloud",
+    "slug": "huawei-cloud",
+    "name": "华为云",
+    "name_en": "Huawei Cloud",
+    "hostname": "huaweicloud.com",
+    "category": "ai-cloud"
+  },
+  {
+    "id": "volcengine",
+    "slug": "volcengine",
+    "name": "火山引擎",
+    "name_en": "Volcano Engine",
+    "hostname": "volcengine.com",
+    "category": "ai-cloud"
+  },
+  {
+    "id": "coreweave",
+    "slug": "coreweave",
+    "name": "CoreWeave",
+    "name_en": "CoreWeave",
+    "hostname": "coreweave.com",
+    "category": "ai-cloud"
+  },
+  {
+    "id": "lambda",
+    "slug": "lambda",
+    "name": "Lambda",
+    "name_en": "Lambda",
+    "hostname": "lambda.ai",
+    "category": "ai-cloud"
+  },
+  {
+    "id": "together-ai",
+    "slug": "together-ai",
+    "name": "Together AI",
+    "name_en": "Together AI",
+    "hostname": "together.ai",
+    "category": "ai-cloud"
+  },
+  {
+    "id": "openai",
+    "slug": "openai",
+    "name": "OpenAI",
+    "name_en": "OpenAI",
+    "hostname": "openai.com",
+    "category": "ai-models"
+  },
+  {
+    "id": "anthropic",
+    "slug": "anthropic",
+    "name": "Anthropic",
+    "name_en": "Anthropic",
+    "hostname": "anthropic.com",
+    "category": "ai-models"
+  },
+  {
+    "id": "deepseek",
+    "slug": "deepseek",
+    "name": "DeepSeek",
+    "name_en": "DeepSeek",
+    "hostname": "deepseek.com",
+    "category": "ai-models"
+  },
+  {
+    "id": "moonshot",
+    "slug": "moonshot",
+    "name": "月之暗面",
+    "name_en": "Moonshot AI",
+    "hostname": "moonshot.cn",
+    "category": "ai-models"
+  },
+  {
+    "id": "zhipu",
+    "slug": "zhipu",
+    "name": "智谱",
+    "name_en": "Zhipu AI",
+    "hostname": "zhipuai.cn",
+    "category": "ai-models"
+  },
+  {
+    "id": "mistral",
+    "slug": "mistral",
+    "name": "Mistral AI",
+    "name_en": "Mistral AI",
+    "hostname": "mistral.ai",
+    "category": "ai-models"
+  },
+  {
+    "id": "xai",
+    "slug": "xai",
+    "name": "xAI",
+    "name_en": "xAI",
+    "hostname": "x.ai",
+    "category": "ai-models"
+  }
+]

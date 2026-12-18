@@ -1,0 +1,10 @@
+[
+  {
+    "id": "github-overseas",
+    "name": "GitHub 托管 Runner",
+    "name_en": "GitHub-hosted runner",
+    "short_name": "GitHub 托管",
+    "short_name_en": "GitHub-hosted",
+    "default": true
+  }
+]

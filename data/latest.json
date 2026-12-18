@@ -1,0 +1,1485 @@
+{
+  "run_id": "run-3e85e7bb-43b2-4701-b865-b28ac5ba95ae",
+  "vantage_id": "github-overseas",
+  "scheduled_for": "2026-12-18",
+  "started_at": "2026-12-18T09:25:20.975Z",
+  "completed_at": "2026-12-18T09:25:20.975Z",
+  "trigger_kind": "scheduled",
+  "scanner_version": "1",
+  "observations": [
+    {
+      "target_id": "alibaba",
+      "checked_at": "2026-12-18T09:25:12.813Z",
+      "verdict": "classical_only",
+      "tier": 3,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": false,
+      "selected": {
+        "A": "X25519",
+        "B": "X25519",
+        "C": "alert:40",
+        "D": "X25519",
+        "E": "X25519"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 565
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 1099
+        },
+        "C": {
+          "kind": "alert",
+          "alertLevel": 2,
+          "alertDescription": 40,
+          "latencyMs": 665
+        },
+        "D": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 761
+        },
+        "E": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 1197
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 1197,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "alibaba-cloud",
+      "checked_at": "2026-12-18T09:25:15.832Z",
+      "verdict": "tls13_unsupported",
+      "tier": 4,
+      "tier_rule_version": "2",
+      "tls13": false,
+      "pqc_supported": false,
+      "selected": {
+        "A": "tls1.2",
+        "B": "tls1.2",
+        "C": "alert:40",
+        "D": "tls1.2",
+        "E": "tls1.2"
+      },
+      "probes": {
+        "A": {
+          "kind": "tls12",
+          "selectedVersion": 771,
+          "cipherSuite": 49195,
+          "latencyMs": 539
+        },
+        "B": {
+          "kind": "tls12",
+          "selectedVersion": 771,
+          "cipherSuite": 49195,
+          "latencyMs": 540
+        },
+        "C": {
+          "kind": "alert",
+          "alertLevel": 2,
+          "alertDescription": 40,
+          "latencyMs": 608
+        },
+        "D": {
+          "kind": "tls12",
+          "selectedVersion": 771,
+          "cipherSuite": 49195,
+          "latencyMs": 607
+        },
+        "E": {
+          "kind": "tls12",
+          "selectedVersion": 771,
+          "cipherSuite": 49195,
+          "latencyMs": 700
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 700,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "amazon",
+      "checked_at": "2026-12-18T09:25:14.914Z",
+      "verdict": "classical_only",
+      "tier": 3,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": false,
+      "selected": {
+        "A": "X25519",
+        "B": "X25519",
+        "C": "alert:40",
+        "D": "X25519",
+        "E": "X25519"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 10
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 74
+        },
+        "C": {
+          "kind": "alert",
+          "alertLevel": 2,
+          "alertDescription": 40,
+          "latencyMs": 73
+        },
+        "D": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 80
+        },
+        "E": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 80
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 80,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "anthropic",
+      "checked_at": "2026-12-18T09:25:17.020Z",
+      "verdict": "pqc_preferred",
+      "tier": 1,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": true,
+      "selected": {
+        "A": "X25519MLKEM768",
+        "B": "X25519MLKEM768",
+        "C": "X25519MLKEM768",
+        "D": "hrr:X25519MLKEM768",
+        "E": "hrr:X25519MLKEM768"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 15
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 13
+        },
+        "C": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 14
+        },
+        "D": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 14
+        },
+        "E": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 14
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 15,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "apple",
+      "checked_at": "2026-12-18T09:25:14.834Z",
+      "verdict": "pqc_preferred",
+      "tier": 1,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": true,
+      "selected": {
+        "A": "X25519MLKEM768",
+        "B": "X25519MLKEM768",
+        "C": "X25519MLKEM768",
+        "D": "hrr:X25519MLKEM768",
+        "E": "hrr:X25519MLKEM768"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 7
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 8
+        },
+        "C": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 9
+        },
+        "D": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 8
+        },
+        "E": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 8
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 9,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "baidu",
+      "checked_at": "2026-12-18T09:25:14.653Z",
+      "verdict": "tls13_unsupported",
+      "tier": 4,
+      "tier_rule_version": "2",
+      "tls13": false,
+      "pqc_supported": false,
+      "selected": {
+        "A": "tls1.2",
+        "B": "tls1.2",
+        "C": "alert:40",
+        "D": "tls1.2",
+        "E": "tls1.2"
+      },
+      "probes": {
+        "A": {
+          "kind": "tls12",
+          "selectedVersion": 771,
+          "cipherSuite": 49199,
+          "latencyMs": 2105
+        },
+        "B": {
+          "kind": "tls12",
+          "selectedVersion": 771,
+          "cipherSuite": 49199,
+          "latencyMs": 3037
+        },
+        "C": {
+          "kind": "alert",
+          "alertLevel": 2,
+          "alertDescription": 40,
+          "latencyMs": 2087
+        },
+        "D": {
+          "kind": "tls12",
+          "selectedVersion": 771,
+          "cipherSuite": 49199,
+          "latencyMs": 2116
+        },
+        "E": {
+          "kind": "tls12",
+          "selectedVersion": 771,
+          "cipherSuite": 49199,
+          "latencyMs": 2369
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 3037,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "bytedance",
+      "checked_at": "2026-12-18T09:25:13.654Z",
+      "verdict": "classical_only",
+      "tier": 3,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": false,
+      "selected": {
+        "A": "X25519",
+        "B": "X25519",
+        "C": "alert:40",
+        "D": "X25519",
+        "E": "X25519"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 1827
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 1781
+        },
+        "C": {
+          "kind": "alert",
+          "alertLevel": 2,
+          "alertDescription": 40,
+          "latencyMs": 1955
+        },
+        "D": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 1958
+        },
+        "E": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 2038
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 2038,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "coreweave",
+      "checked_at": "2026-12-18T09:25:16.866Z",
+      "verdict": "pqc_preferred",
+      "tier": 1,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": true,
+      "selected": {
+        "A": "X25519MLKEM768",
+        "B": "X25519MLKEM768",
+        "C": "X25519MLKEM768",
+        "D": "hrr:X25519MLKEM768",
+        "E": "hrr:X25519MLKEM768"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 52
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 52
+        },
+        "C": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 51
+        },
+        "D": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 48
+        },
+        "E": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 50
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 52,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "deepseek",
+      "checked_at": "2026-12-18T09:25:17.098Z",
+      "verdict": "pqc_preferred",
+      "tier": 1,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": true,
+      "selected": {
+        "A": "X25519MLKEM768",
+        "B": "X25519MLKEM768",
+        "C": "X25519MLKEM768",
+        "D": "hrr:X25519MLKEM768",
+        "E": "hrr:X25519MLKEM768"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 78
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 77
+        },
+        "C": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 78
+        },
+        "D": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 78
+        },
+        "E": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 76
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 78,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "github",
+      "checked_at": "2026-12-18T09:25:15.132Z",
+      "verdict": "classical_only",
+      "tier": 3,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": false,
+      "selected": {
+        "A": "X25519",
+        "B": "X25519",
+        "C": "alert:40",
+        "D": "X25519",
+        "E": "X25519"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 5
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 5
+        },
+        "C": {
+          "kind": "alert",
+          "alertLevel": 2,
+          "alertDescription": 40,
+          "latencyMs": 7
+        },
+        "D": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 8
+        },
+        "E": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 10
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 10,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "google",
+      "checked_at": "2026-12-18T09:25:14.818Z",
+      "verdict": "pqc_preferred",
+      "tier": 1,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": true,
+      "selected": {
+        "A": "X25519MLKEM768",
+        "B": "X25519MLKEM768",
+        "C": "X25519MLKEM768",
+        "D": "hrr:X25519MLKEM768",
+        "E": "hrr:X25519MLKEM768"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 123
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 123
+        },
+        "C": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 123
+        },
+        "D": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 123
+        },
+        "E": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 122
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 125,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "huawei-cloud",
+      "checked_at": "2026-12-18T09:25:16.814Z",
+      "verdict": "tls13_unsupported",
+      "tier": 4,
+      "tier_rule_version": "2",
+      "tls13": false,
+      "pqc_supported": false,
+      "selected": {
+        "A": "tls1.2",
+        "B": "tls1.2",
+        "C": "alert:40",
+        "D": "tls1.2",
+        "E": "tls1.2"
+      },
+      "probes": {
+        "A": {
+          "kind": "tls12",
+          "selectedVersion": 771,
+          "cipherSuite": 49199,
+          "latencyMs": 610
+        },
+        "B": {
+          "kind": "tls12",
+          "selectedVersion": 771,
+          "cipherSuite": 49199,
+          "latencyMs": 607
+        },
+        "C": {
+          "kind": "alert",
+          "alertLevel": 2,
+          "alertDescription": 40,
+          "latencyMs": 687
+        },
+        "D": {
+          "kind": "tls12",
+          "selectedVersion": 771,
+          "cipherSuite": 49199,
+          "latencyMs": 685
+        },
+        "E": {
+          "kind": "tls12",
+          "selectedVersion": 771,
+          "cipherSuite": 49199,
+          "latencyMs": 777
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 777,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "jd",
+      "checked_at": "2026-12-18T09:25:14.693Z",
+      "verdict": "classical_only",
+      "tier": 3,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": false,
+      "selected": {
+        "A": "X25519",
+        "B": "X25519",
+        "C": "alert:40",
+        "D": "X25519",
+        "E": "X25519"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 1350
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 1840
+        },
+        "C": {
+          "kind": "alert",
+          "alertLevel": 2,
+          "alertDescription": 40,
+          "latencyMs": 1584
+        },
+        "D": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 1879
+        },
+        "E": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 1808
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 1879,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "lambda",
+      "checked_at": "2026-12-18T09:25:16.954Z",
+      "verdict": "pqc_preferred",
+      "tier": 1,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": true,
+      "selected": {
+        "A": "X25519MLKEM768",
+        "B": "X25519MLKEM768",
+        "C": "X25519MLKEM768",
+        "D": "hrr:X25519MLKEM768",
+        "E": "hrr:X25519MLKEM768"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 84
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 85
+        },
+        "C": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 86
+        },
+        "D": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 87
+        },
+        "E": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 87
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 88,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "meituan",
+      "checked_at": "2026-12-18T09:25:17.655Z",
+      "verdict": "probe_failed",
+      "tier": null,
+      "tier_rule_version": "2",
+      "tls13": false,
+      "pqc_supported": false,
+      "selected": {
+        "A": "timeout",
+        "B": "timeout",
+        "C": "timeout",
+        "D": "timeout",
+        "E": "timeout"
+      },
+      "probes": {
+        "A": {
+          "kind": "timeout",
+          "message": "connect timeout",
+          "latencyMs": 4001
+        },
+        "B": {
+          "kind": "timeout",
+          "message": "connect timeout",
+          "latencyMs": 4001
+        },
+        "C": {
+          "kind": "timeout",
+          "message": "connect timeout",
+          "latencyMs": 4001
+        },
+        "D": {
+          "kind": "timeout",
+          "message": "connect timeout",
+          "latencyMs": 4001
+        },
+        "E": {
+          "kind": "timeout",
+          "message": "connect timeout",
+          "latencyMs": 4001
+        }
+      },
+      "error_kind": "probe_failed",
+      "latency_ms": 4001,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "meta",
+      "checked_at": "2026-12-18T09:25:14.965Z",
+      "verdict": "pqc_preferred",
+      "tier": 1,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": true,
+      "selected": {
+        "A": "X25519MLKEM768",
+        "B": "X25519MLKEM768",
+        "C": "X25519MLKEM768",
+        "D": "hrr:X25519MLKEM768",
+        "E": "hrr:X25519MLKEM768"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 48
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 41
+        },
+        "C": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 50
+        },
+        "D": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 40
+        },
+        "E": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 49
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 51,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "microsoft",
+      "checked_at": "2026-12-18T09:25:14.825Z",
+      "verdict": "pqc_preferred",
+      "tier": 1,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": true,
+      "selected": {
+        "A": "X25519MLKEM768",
+        "B": "X25519MLKEM768",
+        "C": "X25519MLKEM768",
+        "D": "hrr:X25519MLKEM768",
+        "E": "hrr:X25519MLKEM768"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 7
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 6
+        },
+        "C": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 7
+        },
+        "D": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 6
+        },
+        "E": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 7
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 7,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "mistral",
+      "checked_at": "2026-12-18T09:25:18.523Z",
+      "verdict": "pqc_preferred",
+      "tier": 1,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": true,
+      "selected": {
+        "A": "X25519MLKEM768",
+        "B": "X25519MLKEM768",
+        "C": "X25519MLKEM768",
+        "D": "hrr:X25519MLKEM768",
+        "E": "hrr:X25519MLKEM768"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 865
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 867
+        },
+        "C": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 867
+        },
+        "D": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 868
+        },
+        "E": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 867
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 868,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "moonshot",
+      "checked_at": "2026-12-18T09:25:20.700Z",
+      "verdict": "classical_only",
+      "tier": 3,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": false,
+      "selected": {
+        "A": "X25519",
+        "B": "X25519",
+        "C": "alert:40",
+        "D": "X25519",
+        "E": "X25519"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 3640
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 840
+        },
+        "C": {
+          "kind": "alert",
+          "alertLevel": 2,
+          "alertDescription": 40,
+          "latencyMs": 999
+        },
+        "D": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 994
+        },
+        "E": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 1053
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 3640,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "netease",
+      "checked_at": "2026-12-18T09:25:16.437Z",
+      "verdict": "tls13_unsupported",
+      "tier": 4,
+      "tier_rule_version": "2",
+      "tls13": false,
+      "pqc_supported": false,
+      "selected": {
+        "A": "tls1.2",
+        "B": "tls1.2",
+        "C": "alert:40",
+        "D": "tls1.2",
+        "E": "tls1.2"
+      },
+      "probes": {
+        "A": {
+          "kind": "tls12",
+          "selectedVersion": 771,
+          "cipherSuite": 49199,
+          "latencyMs": 1604
+        },
+        "B": {
+          "kind": "tls12",
+          "selectedVersion": 771,
+          "cipherSuite": 49199,
+          "latencyMs": 565
+        },
+        "C": {
+          "kind": "alert",
+          "alertLevel": 2,
+          "alertDescription": 40,
+          "latencyMs": 1650
+        },
+        "D": {
+          "kind": "tls12",
+          "selectedVersion": 771,
+          "cipherSuite": 49199,
+          "latencyMs": 1437
+        },
+        "E": {
+          "kind": "tls12",
+          "selectedVersion": 771,
+          "cipherSuite": 49199,
+          "latencyMs": 1784
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 1784,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "netflix",
+      "checked_at": "2026-12-18T09:25:15.122Z",
+      "verdict": "classical_only",
+      "tier": 3,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": false,
+      "selected": {
+        "A": "X25519",
+        "B": "X25519",
+        "C": "alert:40",
+        "D": "X25519",
+        "E": "X25519"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 152
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 149
+        },
+        "C": {
+          "kind": "alert",
+          "alertLevel": 2,
+          "alertDescription": 40,
+          "latencyMs": 71
+        },
+        "D": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 156
+        },
+        "E": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 152
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 157,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "openai",
+      "checked_at": "2026-12-18T09:25:17.005Z",
+      "verdict": "pqc_preferred",
+      "tier": 1,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": true,
+      "selected": {
+        "A": "X25519MLKEM768",
+        "B": "X25519MLKEM768",
+        "C": "X25519MLKEM768",
+        "D": "hrr:X25519MLKEM768",
+        "E": "hrr:X25519MLKEM768"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 10
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 8
+        },
+        "C": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 13
+        },
+        "D": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 11
+        },
+        "E": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 18
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 18,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "tencent",
+      "checked_at": "2026-12-18T09:25:17.060Z",
+      "verdict": "probe_failed",
+      "tier": null,
+      "tier_rule_version": "2",
+      "tls13": false,
+      "pqc_supported": false,
+      "selected": {
+        "A": "timeout",
+        "B": "tls1.2",
+        "C": "alert:40",
+        "D": "tls1.2",
+        "E": "tls1.2"
+      },
+      "probes": {
+        "A": {
+          "kind": "timeout",
+          "message": "handshake timeout",
+          "latencyMs": 5451
+        },
+        "B": {
+          "kind": "tls12",
+          "selectedVersion": 771,
+          "cipherSuite": 49199,
+          "latencyMs": 679
+        },
+        "C": {
+          "kind": "alert",
+          "alertLevel": 2,
+          "alertDescription": 40,
+          "latencyMs": 4243
+        },
+        "D": {
+          "kind": "tls12",
+          "selectedVersion": 771,
+          "cipherSuite": 49199,
+          "latencyMs": 2207
+        },
+        "E": {
+          "kind": "tls12",
+          "selectedVersion": 771,
+          "cipherSuite": 49199,
+          "latencyMs": 2131
+        }
+      },
+      "error_kind": "probe_failed",
+      "latency_ms": 5451,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "tencent-cloud",
+      "checked_at": "2026-12-18T09:25:16.037Z",
+      "verdict": "classical_only",
+      "tier": 3,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": false,
+      "selected": {
+        "A": "X25519",
+        "B": "X25519",
+        "C": "alert:40",
+        "D": "X25519",
+        "E": "X25519"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 200
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 200
+        },
+        "C": {
+          "kind": "alert",
+          "alertLevel": 2,
+          "alertDescription": 40,
+          "latencyMs": 200
+        },
+        "D": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 204
+        },
+        "E": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 199
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 205,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "together-ai",
+      "checked_at": "2026-12-18T09:25:16.987Z",
+      "verdict": "pqc_preferred",
+      "tier": 1,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": true,
+      "selected": {
+        "A": "X25519MLKEM768",
+        "B": "X25519MLKEM768",
+        "C": "X25519MLKEM768",
+        "D": "hrr:X25519MLKEM768",
+        "E": "hrr:X25519MLKEM768"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 17
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 16
+        },
+        "C": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 27
+        },
+        "D": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 26
+        },
+        "E": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 32
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 33,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "volcengine",
+      "checked_at": "2026-12-18T09:25:18.782Z",
+      "verdict": "classical_only",
+      "tier": 3,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": false,
+      "selected": {
+        "A": "X25519",
+        "B": "X25519",
+        "C": "alert:40",
+        "D": "X25519",
+        "E": "X25519"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 1109
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 1115
+        },
+        "C": {
+          "kind": "alert",
+          "alertLevel": 2,
+          "alertDescription": 40,
+          "latencyMs": 964
+        },
+        "D": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 1312
+        },
+        "E": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4866,
+          "latencyMs": 2344
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 2345,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "xai",
+      "checked_at": "2026-12-18T09:25:18.536Z",
+      "verdict": "pqc_preferred",
+      "tier": 1,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": true,
+      "selected": {
+        "A": "X25519MLKEM768",
+        "B": "X25519MLKEM768",
+        "C": "X25519MLKEM768",
+        "D": "hrr:X25519MLKEM768",
+        "E": "hrr:X25519MLKEM768"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 12
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 12
+        },
+        "C": {
+          "kind": "server_hello",
+          "selectedGroup": 4588,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 11
+        },
+        "D": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 12
+        },
+        "E": {
+          "kind": "hrr",
+          "selectedGroup": 4588,
+          "latencyMs": 13
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 13,
+      "probe_version": "3"
+    },
+    {
+      "target_id": "zhipu",
+      "checked_at": "2026-12-18T09:25:20.973Z",
+      "verdict": "classical_only",
+      "tier": 3,
+      "tier_rule_version": "2",
+      "tls13": true,
+      "pqc_supported": false,
+      "selected": {
+        "A": "X25519",
+        "B": "X25519",
+        "C": "alert:40",
+        "D": "X25519",
+        "E": "X25519"
+      },
+      "probes": {
+        "A": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 3615
+        },
+        "B": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 3610
+        },
+        "C": {
+          "kind": "alert",
+          "alertLevel": 2,
+          "alertDescription": 40,
+          "latencyMs": 3875
+        },
+        "D": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 3836
+        },
+        "E": {
+          "kind": "server_hello",
+          "selectedGroup": 29,
+          "selectedVersion": 772,
+          "cipherSuite": 4865,
+          "latencyMs": 3862
+        }
+      },
+      "error_kind": null,
+      "latency_ms": 3875,
+      "probe_version": "3"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "pqc-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "tracker:scan": "tsx scripts/tracker/scan.ts",
+    "tracker:export": "tsx scripts/tracker/export.ts",
+    "tracker:keepalive": "tsx scripts/tracker/keepalive.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
