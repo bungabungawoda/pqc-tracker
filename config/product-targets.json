@@ -5,7 +5,7 @@
     "name": "QQ",
     "name_en": "QQ",
     "hostname": "qq.com",
-    "category": "product",
+    "category": "domestic-internet",
     "owner": "腾讯"
   },
   {
@@ -14,7 +14,7 @@
     "name": "微信",
     "name_en": "WeChat",
     "hostname": "weixin.com",
-    "category": "product",
+    "category": "domestic-internet",
     "owner": "腾讯"
   },
   {
@@ -23,7 +23,7 @@
     "name": "抖音",
     "name_en": "Douyin",
     "hostname": "douyin.com",
-    "category": "product",
+    "category": "domestic-internet",
     "owner": "字节跳动"
   },
   {
@@ -32,7 +32,7 @@
     "name": "今日头条",
     "name_en": "Toutiao",
     "hostname": "toutiao.com",
-    "category": "product",
+    "category": "domestic-internet",
     "owner": "字节跳动"
   },
   {
@@ -41,7 +41,7 @@
     "name": "豆瓣",
     "name_en": "Douban",
     "hostname": "douban.com",
-    "category": "product",
+    "category": "domestic-internet",
     "owner": "豆瓣"
   },
   {
@@ -50,7 +50,7 @@
     "name": "新浪",
     "name_en": "Sina",
     "hostname": "sina.com.cn",
-    "category": "product",
+    "category": "domestic-internet",
     "owner": "新浪"
   },
   {
@@ -59,7 +59,7 @@
     "name": "知乎",
     "name_en": "Zhihu",
     "hostname": "zhihu.com",
-    "category": "product",
+    "category": "domestic-internet",
     "owner": "知乎"
   },
   {
@@ -68,7 +68,7 @@
     "name": "爱奇艺",
     "name_en": "iQIYI",
     "hostname": "iqiyi.com",
-    "category": "product",
+    "category": "domestic-internet",
     "owner": "爱奇艺"
   },
   {
@@ -77,7 +77,7 @@
     "name": "优酷",
     "name_en": "Youku",
     "hostname": "youku.com",
-    "category": "product",
+    "category": "domestic-internet",
     "owner": "阿里巴巴"
   },
   {
@@ -86,7 +86,7 @@
     "name": "携程",
     "name_en": "Ctrip",
     "hostname": "ctrip.com",
-    "category": "product",
+    "category": "domestic-internet",
     "owner": "携程"
   },
   {
@@ -95,7 +95,7 @@
     "name": "去哪儿",
     "name_en": "Qunar",
     "hostname": "qunar.com",
-    "category": "product",
+    "category": "domestic-internet",
     "owner": "携程"
   },
   {
@@ -104,7 +104,7 @@
     "name": "唯品会",
     "name_en": "Vipshop",
     "hostname": "vip.com",
-    "category": "product",
+    "category": "domestic-internet",
     "owner": "唯品会"
   },
   {
@@ -113,7 +113,7 @@
     "name": "淘宝",
     "name_en": "Taobao",
     "hostname": "taobao.com",
-    "category": "product",
+    "category": "domestic-internet",
     "owner": "阿里巴巴"
   },
   {
@@ -122,7 +122,7 @@
     "name": "天猫",
     "name_en": "Tmall",
     "hostname": "tmall.com",
-    "category": "product",
+    "category": "domestic-internet",
     "owner": "阿里巴巴"
   },
   {
@@ -131,7 +131,7 @@
     "name": "支付宝",
     "name_en": "Alipay",
     "hostname": "alipay.com",
-    "category": "product",
+    "category": "domestic-internet",
     "owner": "蚂蚁集团"
   },
   {
@@ -140,7 +140,7 @@
     "name": "网易163",
     "name_en": "NetEase 163",
     "hostname": "163.com",
-    "category": "product",
+    "category": "domestic-internet",
     "owner": "网易"
   },
   {
@@ -149,7 +149,7 @@
     "name": "YouTube",
     "name_en": "YouTube",
     "hostname": "youtube.com",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Google"
   },
   {
@@ -158,7 +158,7 @@
     "name": "Facebook",
     "name_en": "Facebook",
     "hostname": "facebook.com",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Meta"
   },
   {
@@ -167,7 +167,7 @@
     "name": "Instagram",
     "name_en": "Instagram",
     "hostname": "instagram.com",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Meta"
   },
   {
@@ -176,7 +176,7 @@
     "name": "Threads",
     "name_en": "Threads",
     "hostname": "threads.net",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Meta"
   },
   {
@@ -185,7 +185,7 @@
     "name": "X",
     "name_en": "X",
     "hostname": "x.com",
-    "category": "product",
+    "category": "international-internet",
     "owner": "xAI"
   },
   {
@@ -194,7 +194,7 @@
     "name": "TikTok",
     "name_en": "TikTok",
     "hostname": "tiktok.com",
-    "category": "product",
+    "category": "international-internet",
     "owner": "字节跳动"
   },
   {
@@ -203,7 +203,7 @@
     "name": "Snapchat",
     "name_en": "Snapchat",
     "hostname": "snapchat.com",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Snap"
   },
   {
@@ -212,7 +212,7 @@
     "name": "Telegram",
     "name_en": "Telegram",
     "hostname": "telegram.org",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Telegram"
   },
   {
@@ -221,7 +221,7 @@
     "name": "WhatsApp",
     "name_en": "WhatsApp",
     "hostname": "whatsapp.com",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Meta"
   },
   {
@@ -230,7 +230,7 @@
     "name": "LinkedIn",
     "name_en": "LinkedIn",
     "hostname": "linkedin.com",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Microsoft"
   },
   {
@@ -239,7 +239,7 @@
     "name": "Reddit",
     "name_en": "Reddit",
     "hostname": "reddit.com",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Reddit"
   },
   {
@@ -248,7 +248,7 @@
     "name": "Pinterest",
     "name_en": "Pinterest",
     "hostname": "pinterest.com",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Pinterest"
   },
   {
@@ -257,7 +257,7 @@
     "name": "Wikipedia",
     "name_en": "Wikipedia",
     "hostname": "wikipedia.org",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Wikimedia"
   },
   {
@@ -266,7 +266,7 @@
     "name": "Bing",
     "name_en": "Bing",
     "hostname": "bing.com",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Microsoft"
   },
   {
@@ -275,7 +275,7 @@
     "name": "Microsoft 365",
     "name_en": "Microsoft 365",
     "hostname": "office.com",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Microsoft"
   },
   {
@@ -284,7 +284,7 @@
     "name": "ChatGPT",
     "name_en": "ChatGPT",
     "hostname": "chatgpt.com",
-    "category": "product",
+    "category": "international-internet",
     "owner": "OpenAI"
   },
   {
@@ -293,7 +293,7 @@
     "name": "Claude",
     "name_en": "Claude",
     "hostname": "claude.ai",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Anthropic"
   },
   {
@@ -302,7 +302,7 @@
     "name": "Gemini",
     "name_en": "Gemini",
     "hostname": "gemini.google.com",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Google"
   },
   {
@@ -311,7 +311,7 @@
     "name": "Perplexity",
     "name_en": "Perplexity",
     "hostname": "perplexity.ai",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Perplexity"
   },
   {
@@ -320,7 +320,7 @@
     "name": "Grok",
     "name_en": "Grok",
     "hostname": "grok.com",
-    "category": "product",
+    "category": "international-internet",
     "owner": "xAI"
   },
   {
@@ -329,7 +329,7 @@
     "name": "Microsoft Copilot",
     "name_en": "Microsoft Copilot",
     "hostname": "copilot.microsoft.com",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Microsoft"
   },
   {
@@ -338,7 +338,7 @@
     "name": "Spotify",
     "name_en": "Spotify",
     "hostname": "spotify.com",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Spotify"
   },
   {
@@ -347,7 +347,7 @@
     "name": "Zoom",
     "name_en": "Zoom",
     "hostname": "zoom.us",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Zoom"
   },
   {
@@ -356,7 +356,7 @@
     "name": "Twitch",
     "name_en": "Twitch",
     "hostname": "twitch.tv",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Amazon"
   },
   {
@@ -365,7 +365,7 @@
     "name": "Discord",
     "name_en": "Discord",
     "hostname": "discord.com",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Discord"
   },
   {
@@ -374,7 +374,7 @@
     "name": "Shopify",
     "name_en": "Shopify",
     "hostname": "shopify.com",
-    "category": "product",
+    "category": "international-internet",
     "owner": "Shopify"
   },
   {
@@ -383,7 +383,7 @@
     "name": "Kimi",
     "name_en": "Kimi",
     "hostname": "kimi.com",
-    "category": "product",
+    "category": "domestic-internet",
     "owner": "月之暗面"
   },
   {
@@ -392,7 +392,7 @@
     "name": "豆包",
     "name_en": "Doubao",
     "hostname": "doubao.com",
-    "category": "product",
+    "category": "domestic-internet",
     "owner": "字节跳动"
   },
   {
@@ -401,7 +401,7 @@
     "name": "通义",
     "name_en": "Tongyi",
     "hostname": "tongyi.aliyun.com",
-    "category": "product",
+    "category": "domestic-internet",
     "owner": "阿里巴巴"
   },
   {
@@ -410,7 +410,7 @@
     "name": "智谱清言",
     "name_en": "ChatGLM",
     "hostname": "chatglm.cn",
-    "category": "product",
+    "category": "domestic-internet",
     "owner": "智谱"
   },
   {
@@ -419,7 +419,7 @@
     "name": "海螺 AI",
     "name_en": "Hailuo AI",
     "hostname": "hailuoai.com",
-    "category": "product",
+    "category": "domestic-internet",
     "owner": "MiniMax"
   }
 ]

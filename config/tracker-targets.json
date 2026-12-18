@@ -325,7 +325,7 @@
     "name": "阿里云",
     "name_en": "Alibaba Cloud",
     "hostname": "alibabacloud.com",
-    "category": "ai-cloud"
+    "category": "domestic-internet"
   },
   {
     "id": "tencent-cloud",
@@ -333,7 +333,7 @@
     "name": "腾讯云",
     "name_en": "Tencent Cloud",
     "hostname": "cloud.tencent.com",
-    "category": "ai-cloud"
+    "category": "domestic-internet"
   },
   {
     "id": "huawei-cloud",
@@ -341,7 +341,7 @@
     "name": "华为云",
     "name_en": "Huawei Cloud",
     "hostname": "huaweicloud.com",
-    "category": "ai-cloud"
+    "category": "domestic-internet"
   },
   {
     "id": "volcengine",
@@ -349,7 +349,7 @@
     "name": "火山引擎",
     "name_en": "Volcano Engine",
     "hostname": "volcengine.com",
-    "category": "ai-cloud"
+    "category": "domestic-internet"
   },
   {
     "id": "coreweave",
@@ -357,7 +357,7 @@
     "name": "CoreWeave",
     "name_en": "CoreWeave",
     "hostname": "coreweave.com",
-    "category": "ai-cloud"
+    "category": "international-internet"
   },
   {
     "id": "lambda",
@@ -365,7 +365,7 @@
     "name": "Lambda",
     "name_en": "Lambda",
     "hostname": "lambda.ai",
-    "category": "ai-cloud"
+    "category": "international-internet"
   },
   {
     "id": "together-ai",
@@ -373,7 +373,7 @@
     "name": "Together AI",
     "name_en": "Together AI",
     "hostname": "together.ai",
-    "category": "ai-cloud"
+    "category": "international-internet"
   },
   {
     "id": "openai",
@@ -381,7 +381,7 @@
     "name": "OpenAI",
     "name_en": "OpenAI",
     "hostname": "openai.com",
-    "category": "ai-models"
+    "category": "international-internet"
   },
   {
     "id": "anthropic",
@@ -389,7 +389,7 @@
     "name": "Anthropic",
     "name_en": "Anthropic",
     "hostname": "anthropic.com",
-    "category": "ai-models"
+    "category": "international-internet"
   },
   {
     "id": "deepseek",
@@ -397,7 +397,7 @@
     "name": "DeepSeek",
     "name_en": "DeepSeek",
     "hostname": "deepseek.com",
-    "category": "ai-models"
+    "category": "domestic-internet"
   },
   {
     "id": "moonshot",
@@ -405,7 +405,7 @@
     "name": "月之暗面",
     "name_en": "Moonshot AI",
     "hostname": "moonshot.cn",
-    "category": "ai-models"
+    "category": "domestic-internet"
   },
   {
     "id": "zhipu",
@@ -413,7 +413,7 @@
     "name": "智谱",
     "name_en": "Zhipu AI",
     "hostname": "zhipuai.cn",
-    "category": "ai-models"
+    "category": "domestic-internet"
   },
   {
     "id": "mistral",
@@ -421,7 +421,7 @@
     "name": "Mistral AI",
     "name_en": "Mistral AI",
     "hostname": "mistral.ai",
-    "category": "ai-models"
+    "category": "international-internet"
   },
   {
     "id": "xai",
@@ -429,7 +429,7 @@
     "name": "xAI",
     "name_en": "xAI",
     "hostname": "x.ai",
-    "category": "ai-models"
+    "category": "international-internet"
   },
   {
     "id": "minimax",
@@ -437,6 +437,6 @@
     "name": "MiniMax",
     "name_en": "MiniMax",
     "hostname": "minimax.io",
-    "category": "ai-models"
+    "category": "domestic-internet"
   }
 ]
