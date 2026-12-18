@@ -128,6 +128,126 @@
     "category": "domestic-internet"
   },
   {
+    "id": "qihoo360",
+    "slug": "qihoo360",
+    "name": "360",
+    "name_en": "360",
+    "hostname": "360.cn",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "huawei",
+    "slug": "huawei",
+    "name": "华为",
+    "name_en": "Huawei",
+    "hostname": "huawei.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "xiaomi",
+    "slug": "xiaomi",
+    "name": "小米",
+    "name_en": "Xiaomi",
+    "hostname": "mi.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "wps",
+    "slug": "wps",
+    "name": "金山办公 WPS",
+    "name_en": "Kingsoft Office",
+    "hostname": "wps.cn",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "58com",
+    "slug": "58com",
+    "name": "58同城",
+    "name_en": "58.com",
+    "hostname": "58.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "beike",
+    "slug": "beike",
+    "name": "贝壳",
+    "name_en": "Beike",
+    "hostname": "ke.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "autohome",
+    "slug": "autohome",
+    "name": "汽车之家",
+    "name_en": "Autohome",
+    "hostname": "autohome.com.cn",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "suning",
+    "slug": "suning",
+    "name": "苏宁",
+    "name_en": "Suning",
+    "hostname": "suning.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "huya",
+    "slug": "huya",
+    "name": "虎牙",
+    "name_en": "Huya",
+    "hostname": "huya.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "douyu",
+    "slug": "douyu",
+    "name": "斗鱼",
+    "name_en": "Douyu",
+    "hostname": "douyu.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "zhipin",
+    "slug": "zhipin",
+    "name": "BOSS直聘",
+    "name_en": "BOSS Zhipin",
+    "hostname": "zhipin.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "tongcheng",
+    "slug": "tongcheng",
+    "name": "同程旅行",
+    "name_en": "Tongcheng Travel",
+    "hostname": "ly.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "dewu",
+    "slug": "dewu",
+    "name": "得物",
+    "name_en": "Dewu",
+    "hostname": "dewu.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "xunlei",
+    "slug": "xunlei",
+    "name": "迅雷",
+    "name_en": "Xunlei",
+    "hostname": "xunlei.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "momo",
+    "slug": "momo",
+    "name": "陌陌",
+    "name_en": "Momo",
+    "hostname": "hellogroup.com",
+    "category": "domestic-internet"
+  },
+  {
     "id": "google",
     "slug": "google",
     "name": "Google",
