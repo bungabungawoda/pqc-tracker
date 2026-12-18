@@ -56,8 +56,8 @@
     "category": "domestic-internet"
   },
   {
-    "id": "kuaishou-company",
-    "slug": "kuaishou-company",
+    "id": "kuaishou",
+    "slug": "kuaishou",
     "name": "快手",
     "name_en": "Kuaishou",
     "hostname": "kuaishou.com",
@@ -72,32 +72,32 @@
     "category": "domestic-internet"
   },
   {
-    "id": "xiaohongshu-company",
-    "slug": "xiaohongshu-company",
+    "id": "xiaohongshu",
+    "slug": "xiaohongshu",
     "name": "小红书",
     "name_en": "Xiaohongshu",
     "hostname": "xiaohongshu.com",
     "category": "domestic-internet"
   },
   {
-    "id": "weibo-company",
-    "slug": "weibo-company",
+    "id": "weibo",
+    "slug": "weibo",
     "name": "微博",
     "name_en": "Weibo",
     "hostname": "weibo.com",
     "category": "domestic-internet"
   },
   {
-    "id": "pinduoduo-company",
-    "slug": "pinduoduo-company",
+    "id": "pinduoduo",
+    "slug": "pinduoduo",
     "name": "拼多多",
     "name_en": "Pinduoduo",
     "hostname": "pinduoduo.com",
     "category": "domestic-internet"
   },
   {
-    "id": "bilibili-company",
-    "slug": "bilibili-company",
+    "id": "bilibili",
+    "slug": "bilibili",
     "name": "哔哩哔哩",
     "name_en": "Bilibili",
     "hostname": "bilibili.com",

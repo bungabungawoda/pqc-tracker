@@ -477,7 +477,7 @@
       "probe_version": "3"
     },
     {
-      "target_id": "bilibili-company",
+      "target_id": "bilibili",
       "checked_at": "2026-12-18T12:04:53.498Z",
       "verdict": "classical_only",
       "tier": 3,
@@ -1955,7 +1955,7 @@
       "probe_version": "3"
     },
     {
-      "target_id": "kuaishou-company",
+      "target_id": "kuaishou",
       "checked_at": "2026-12-18T12:04:58.642Z",
       "verdict": "probe_failed",
       "tier": null,
@@ -2728,7 +2728,7 @@
       "probe_version": "3"
     },
     {
-      "target_id": "pinduoduo-company",
+      "target_id": "pinduoduo",
       "checked_at": "2026-12-18T12:04:52.905Z",
       "verdict": "classical_only",
       "tier": 3,
@@ -7931,7 +7931,7 @@
       "probe_version": "3"
     },
     {
-      "target_id": "weibo-company",
+      "target_id": "weibo",
       "checked_at": "2026-12-18T12:04:52.303Z",
       "verdict": "tls13_unsupported",
       "tier": 4,
@@ -8249,7 +8249,7 @@
       "probe_version": "3"
     },
     {
-      "target_id": "xiaohongshu-company",
+      "target_id": "xiaohongshu",
       "checked_at": "2026-12-18T12:04:51.170Z",
       "verdict": "classical_only",
       "tier": 3,
