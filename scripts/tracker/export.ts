@@ -1,8 +1,13 @@
 import { randomUUID } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
-import { TRACKER_TARGETS } from "../../src/tracker/model";
+import { TRACKER_SCAN_TARGETS } from "../../src/tracker/model";
 import { buildPayload, scanTargets } from "../../src/tracker/scan";
+import {
+  latestObservationFor,
+  loadHistory,
+  splitTargetsForScan,
+} from "./skip-unranked";
 
 const output = process.env.TRACKER_OUTPUT_DIR;
 if (!output) {
@@ -10,12 +15,29 @@ if (!output) {
 }
 
 const scheduledFor = chinaDate();
-const observations = await scanTargets(TRACKER_TARGETS);
+const startedAt = new Date().toISOString();
+const now = new Date();
+const history = loadHistory(output);
+const { scan, skipped } = splitTargetsForScan(
+  TRACKER_SCAN_TARGETS,
+  history,
+  now,
+);
+const fresh = await scanTargets(scan);
+const carried = skipped
+  .map((target) => latestObservationFor(history, target.id))
+  .filter(
+    (observation): observation is NonNullable<typeof observation> =>
+      observation !== undefined,
+  );
+const observations = [...fresh, ...carried].sort((left, right) =>
+  left.target_id.localeCompare(right.target_id),
+);
 const payload = buildPayload(observations, {
   runId: `run-${randomUUID()}`,
   vantageId: "github-overseas",
   scheduledFor,
-  startedAt: new Date().toISOString(),
+  startedAt,
   triggerKind: "scheduled",
 });
 
@@ -43,6 +65,14 @@ console.log(
     run_id: payload.run_id,
     scheduled_for: scheduledFor,
     observations: observations.length,
+    skipped_unranked: skipped.map((target) => target.id),
+    failed: observations
+      .filter((observation) => observation.tier === null)
+      .map((observation) => ({
+        target_id: observation.target_id,
+        verdict: observation.verdict,
+        error_kind: observation.error_kind,
+      })),
     summary: Object.fromEntries(counts),
   }),
 );

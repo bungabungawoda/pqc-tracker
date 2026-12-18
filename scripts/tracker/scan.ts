@@ -1,4 +1,4 @@
-import { TRACKER_TARGETS } from "../../src/tracker/model";
+import { TRACKER_SCAN_TARGETS } from "../../src/tracker/model";
 import type { TrackerPayload } from "../../src/tracker/contracts";
 import {
   buildPayload,
@@ -14,7 +14,7 @@ const runId =
   `github-${process.env.GITHUB_RUN_ID ?? Date.now()}-${scheduledFor}`;
 const startedAt = new Date().toISOString();
 
-const observations = await scanTargets(TRACKER_TARGETS);
+const observations = await scanTargets(TRACKER_SCAN_TARGETS);
 const payload = buildPayload(observations, {
   runId,
   vantageId,
@@ -37,6 +37,13 @@ function printSummary(payload: TrackerPayload) {
       vantage_id: payload.vantage_id,
       scheduled_for: payload.scheduled_for,
       observations: payload.observations.length,
+      failed: payload.observations
+        .filter((observation) => observation.tier === null)
+        .map((observation) => ({
+          target_id: observation.target_id,
+          verdict: observation.verdict,
+          error_kind: observation.error_kind,
+        })),
       summary: Object.fromEntries(counts),
     }),
   );

@@ -1,0 +1,418 @@
+{
+  "source": {
+    "name": "Tranco",
+    "list_id": "N4J7W",
+    "created_on": "2026-12-17T22:00:02.263478",
+    "url": "https://tranco-list.eu/list/N4J7W/1000",
+    "combination_method": "dowdall",
+    "providers": [
+      "crux",
+      "farsight",
+      "majestic",
+      "radar",
+      "umbrella"
+    ]
+  },
+  "targets": [
+    {
+      "rank": 1,
+      "hostname": "google.com"
+    },
+    {
+      "rank": 2,
+      "hostname": "cloudflare.com"
+    },
+    {
+      "rank": 3,
+      "hostname": "ezviz7.com"
+    },
+    {
+      "rank": 4,
+      "hostname": "amazonaws.com"
+    },
+    {
+      "rank": 5,
+      "hostname": "facebook.com"
+    },
+    {
+      "rank": 6,
+      "hostname": "fbcdn.net"
+    },
+    {
+      "rank": 7,
+      "hostname": "googleapis.com"
+    },
+    {
+      "rank": 8,
+      "hostname": "youtube.com"
+    },
+    {
+      "rank": 9,
+      "hostname": "gstatic.com"
+    },
+    {
+      "rank": 10,
+      "hostname": "apple.com"
+    },
+    {
+      "rank": 11,
+      "hostname": "microsoft.com"
+    },
+    {
+      "rank": 12,
+      "hostname": "hicloudcam.com"
+    },
+    {
+      "rank": 13,
+      "hostname": "akamai.net"
+    },
+    {
+      "rank": 14,
+      "hostname": "instagram.com"
+    },
+    {
+      "rank": 15,
+      "hostname": "centinel-analytica.com"
+    },
+    {
+      "rank": 16,
+      "hostname": "akamaiedge.net"
+    },
+    {
+      "rank": 17,
+      "hostname": "linkedin.com"
+    },
+    {
+      "rank": 18,
+      "hostname": "azure.com"
+    },
+    {
+      "rank": 19,
+      "hostname": "gwfb.net"
+    },
+    {
+      "rank": 20,
+      "hostname": "twitter.com"
+    },
+    {
+      "rank": 21,
+      "hostname": "appsflyersdk.com"
+    },
+    {
+      "rank": 22,
+      "hostname": "triplinkintl.com"
+    },
+    {
+      "rank": 23,
+      "hostname": "akadns.net"
+    },
+    {
+      "rank": 24,
+      "hostname": "googletagmanager.com"
+    },
+    {
+      "rank": 25,
+      "hostname": "googlevideo.com"
+    },
+    {
+      "rank": 26,
+      "hostname": "cloudfront.net"
+    },
+    {
+      "rank": 27,
+      "hostname": "mail.ru"
+    },
+    {
+      "rank": 28,
+      "hostname": "amazon.com"
+    },
+    {
+      "rank": 29,
+      "hostname": "domaincontrol.com"
+    },
+    {
+      "rank": 30,
+      "hostname": "github.com"
+    },
+    {
+      "rank": 31,
+      "hostname": "aaplimg.com"
+    },
+    {
+      "rank": 32,
+      "hostname": "sharepoint.com"
+    },
+    {
+      "rank": 33,
+      "hostname": "trafficmanager.net"
+    },
+    {
+      "rank": 34,
+      "hostname": "wikipedia.org"
+    },
+    {
+      "rank": 35,
+      "hostname": "dzen.ru"
+    },
+    {
+      "rank": 36,
+      "hostname": "office.com"
+    },
+    {
+      "rank": 37,
+      "hostname": "h264.io"
+    },
+    {
+      "rank": 38,
+      "hostname": "cloud.microsoft"
+    },
+    {
+      "rank": 39,
+      "hostname": "netflix.com"
+    },
+    {
+      "rank": 40,
+      "hostname": "gtld-servers.net"
+    },
+    {
+      "rank": 41,
+      "hostname": "live.com"
+    },
+    {
+      "rank": 42,
+      "hostname": "fastly.net"
+    },
+    {
+      "rank": 43,
+      "hostname": "apple-dns.net"
+    },
+    {
+      "rank": 44,
+      "hostname": "office.net"
+    },
+    {
+      "rank": 45,
+      "hostname": "whatsapp.net"
+    },
+    {
+      "rank": 46,
+      "hostname": "x.com"
+    },
+    {
+      "rank": 47,
+      "hostname": "pv-cdn.net"
+    },
+    {
+      "rank": 48,
+      "hostname": "bing.com"
+    },
+    {
+      "rank": 49,
+      "hostname": "youtu.be"
+    },
+    {
+      "rank": 50,
+      "hostname": "doubleclick.net"
+    },
+    {
+      "rank": 51,
+      "hostname": "windows.net"
+    },
+    {
+      "rank": 52,
+      "hostname": "googleusercontent.com"
+    },
+    {
+      "rank": 53,
+      "hostname": "googlesyndication.com"
+    },
+    {
+      "rank": 54,
+      "hostname": "pinterest.com"
+    },
+    {
+      "rank": 55,
+      "hostname": "cloudflare.net"
+    },
+    {
+      "rank": 56,
+      "hostname": "wa.me"
+    },
+    {
+      "rank": 57,
+      "hostname": "zoom.us"
+    },
+    {
+      "rank": 58,
+      "hostname": "goo.gl"
+    },
+    {
+      "rank": 59,
+      "hostname": "myfritz.net"
+    },
+    {
+      "rank": 60,
+      "hostname": "whatsapp.com"
+    },
+    {
+      "rank": 61,
+      "hostname": "icloud.com"
+    },
+    {
+      "rank": 62,
+      "hostname": "tiktok.com"
+    },
+    {
+      "rank": 63,
+      "hostname": "wordpress.org"
+    },
+    {
+      "rank": 64,
+      "hostname": "adobe.com"
+    },
+    {
+      "rank": 65,
+      "hostname": "gvt1.com"
+    },
+    {
+      "rank": 66,
+      "hostname": "dotaplabs.net"
+    },
+    {
+      "rank": 67,
+      "hostname": "yahoo.com"
+    },
+    {
+      "rank": 68,
+      "hostname": "googledomains.com"
+    },
+    {
+      "rank": 69,
+      "hostname": "gandi.net"
+    },
+    {
+      "rank": 70,
+      "hostname": "lsrelayaccess.com"
+    },
+    {
+      "rank": 71,
+      "hostname": "a2z.com"
+    },
+    {
+      "rank": 72,
+      "hostname": "windowsupdate.com"
+    },
+    {
+      "rank": 73,
+      "hostname": "tiktokcdn.com"
+    },
+    {
+      "rank": 74,
+      "hostname": "edgekey.net"
+    },
+    {
+      "rank": 75,
+      "hostname": "microsoftonline.com"
+    },
+    {
+      "rank": 76,
+      "hostname": "astrumu.io"
+    },
+    {
+      "rank": 77,
+      "hostname": "supertms.com"
+    },
+    {
+      "rank": 78,
+      "hostname": "spotify.com"
+    },
+    {
+      "rank": 79,
+      "hostname": "opera.com"
+    },
+    {
+      "rank": 80,
+      "hostname": "amazonvideo.com"
+    },
+    {
+      "rank": 81,
+      "hostname": "skype.com"
+    },
+    {
+      "rank": 82,
+      "hostname": "b-cdn.net"
+    },
+    {
+      "rank": 83,
+      "hostname": "virginm.net"
+    },
+    {
+      "rank": 84,
+      "hostname": "aws.dev"
+    },
+    {
+      "rank": 85,
+      "hostname": "vimeo.com"
+    },
+    {
+      "rank": 86,
+      "hostname": "roblox.com"
+    },
+    {
+      "rank": 87,
+      "hostname": "digicert.com"
+    },
+    {
+      "rank": 88,
+      "hostname": "baidu.com"
+    },
+    {
+      "rank": 89,
+      "hostname": "cdninstagram.com"
+    },
+    {
+      "rank": 90,
+      "hostname": "cdn77.org"
+    },
+    {
+      "rank": 91,
+      "hostname": "qq.com"
+    },
+    {
+      "rank": 92,
+      "hostname": "tiktokv.com"
+    },
+    {
+      "rank": 93,
+      "hostname": "ntp.org"
+    },
+    {
+      "rank": 94,
+      "hostname": "3gppnetwork.org"
+    },
+    {
+      "rank": 95,
+      "hostname": "nginx.org"
+    },
+    {
+      "rank": 96,
+      "hostname": "mozilla.org"
+    },
+    {
+      "rank": 97,
+      "hostname": "epicgames.com"
+    },
+    {
+      "rank": 98,
+      "hostname": "f5.com"
+    },
+    {
+      "rank": 99,
+      "hostname": "blogspot.com"
+    },
+    {
+      "rank": 100,
+      "hostname": "t.me"
+    }
+  ]
+}

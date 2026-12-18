@@ -16,6 +16,7 @@ export interface ProbeSpec {
  * - alert：收到 TLS alert
  * - closed：连接在 ServerHello 前关闭
  * - timeout：任一阶段超时
+ * - unreachable：DNS 解析失败、连接被拒绝或网络不可达
  * - blocked：运行时禁止连接
  * - error：其他错误
  */
@@ -26,6 +27,7 @@ export type ProbeKind =
   | "alert"
   | "closed"
   | "timeout"
+  | "unreachable"
   | "blocked"
   | "error";
 

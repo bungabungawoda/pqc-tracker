@@ -19,7 +19,7 @@ export async function executeProbe(
   host: string,
   spec: ProbeSpec,
   transportFactory: ProbeTransportFactory,
-  timeoutMs = 4000,
+  timeoutMs = probeTimeoutMs(),
 ): Promise<ProbeOutcome> {
   const first = await executeProbeOnce(
     host,
@@ -53,7 +53,7 @@ export async function executeProbeOnce(
   host: string,
   spec: ProbeSpec,
   transportFactory: ProbeTransportFactory,
-  timeoutMs = 4000,
+  timeoutMs = probeTimeoutMs(),
 ): Promise<ProbeOutcome> {
   const started = Date.now();
   const transport = transportFactory();
@@ -80,6 +80,20 @@ export async function executeProbeOnce(
     ) {
       return {
         kind: "blocked",
+        message,
+        latencyMs: Date.now() - started,
+      };
+    }
+
+    if (
+      message.includes("ENOTFOUND") ||
+      message.includes("EAI_AGAIN") ||
+      message.includes("ECONNREFUSED") ||
+      message.includes("EHOSTUNREACH") ||
+      message.includes("ENETUNREACH")
+    ) {
+      return {
+        kind: "unreachable",
         message,
         latencyMs: Date.now() - started,
       };
@@ -138,4 +152,9 @@ function withTimeout<T>(
   return Promise.race([promise, timeout]).finally(() => {
     if (timer !== undefined) clearTimeout(timer);
   });
+}
+
+function probeTimeoutMs(): number {
+  const value = Number(process.env.TRACKER_PROBE_TIMEOUT_MS ?? "8000");
+  return Number.isFinite(value) && value > 0 ? Math.min(value, 30_000) : 8000;
 }

@@ -1,85 +1,46 @@
-import { classify, isPqcGroup, selectedGroup, type ProbeSet } from "../classify";
-import { groupName } from "../tls-wire";
+import type { ProbeSet } from "../classify";
 import type { ProbeOutcome } from "../types";
 import type { TrackerTarget } from "./model";
 import { probeFromNode } from "./node-probe";
-import { tierForVerdict, TIER_RULE_VERSION } from "./tier";
-import { PROBE_VERSION, TRACKER_SCANNER_VERSION } from "../version";
+import { buildObservation } from "./observation";
+import { TRACKER_SCANNER_VERSION } from "../version";
 import { STANDARD_SPECS } from "../specs";
 import type {
   TrackerObservationInput,
   TrackerPayload,
 } from "./contracts";
 
-export function buildObservation(
-  target: TrackerTarget,
-  probes: ProbeSet,
-  checkedAt: string,
-  latencyMs: number,
-): TrackerObservationInput {
-  const verdict = classify(probes);
-  const outcomes = Object.values(probes);
-  return {
-    target_id: target.id,
-    checked_at: checkedAt,
-    verdict,
-    tier: tierForVerdict(verdict),
-    tier_rule_version: TIER_RULE_VERSION,
-    tls13: outcomes.some(
-      (outcome) =>
-        outcome.kind === "server_hello" || outcome.kind === "hrr",
-    ),
-    pqc_supported: outcomes.some((outcome) =>
-      isPqcGroup(selectedGroup(outcome)),
-    ),
-    selected: {
-      A: selectedLabel(probes.A),
-      B: selectedLabel(probes.B),
-      C: selectedLabel(probes.C),
-      D: selectedLabel(probes.D),
-      E: selectedLabel(probes.E),
-    },
-    probes,
-    error_kind:
-      verdict === "blocked" || verdict === "probe_failed" ? verdict : null,
-    latency_ms: latencyMs,
-    probe_version: PROBE_VERSION,
-  };
-}
+export { buildObservation };
 
 export async function scanTarget(
   target: TrackerTarget,
 ): Promise<TrackerObservationInput> {
   const started = Date.now();
+  const attempts = scanAttempts();
+  let probes: ProbeSet | null = null;
+
   try {
-    const [A, B, C, D, E] = await Promise.all([
-      probeFromNode(target.hostname, STANDARD_SPECS.A),
-      probeFromNode(target.hostname, STANDARD_SPECS.B),
-      probeFromNode(target.hostname, STANDARD_SPECS.C),
-      probeFromNode(target.hostname, STANDARD_SPECS.D),
-      probeFromNode(target.hostname, STANDARD_SPECS.E),
-    ]);
-    return buildObservation(
-      target,
-      { A, B, C, D, E },
-      new Date().toISOString(),
-      Date.now() - started,
-    );
+    for (let attempt = 1; attempt <= attempts; attempt += 1) {
+      probes = await probeTarget(target);
+      if (!isTransientProbeSet(probes) || attempt === attempts) break;
+      await sleep(backoffMs(attempt));
+    }
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);
-    const failed: ProbeOutcome = { kind: "error", message };
-    return buildObservation(
-      target,
-      { A: failed, B: failed, C: failed, D: failed, E: failed },
-      new Date().toISOString(),
-      Date.now() - started,
-    );
+    probes = failedProbeSet(message);
   }
+
+  return buildObservation(
+    target,
+    probes ?? failedProbeSet("probe did not produce a result"),
+    new Date().toISOString(),
+    Date.now() - started,
+  );
 }
 
 export async function scanTargets(
   targets: TrackerTarget[],
-  concurrency = 4,
+  concurrency = scanConcurrency(),
 ): Promise<TrackerObservationInput[]> {
   const observations: TrackerObservationInput[] = [];
   let next = 0;
@@ -98,6 +59,51 @@ export async function scanTargets(
   return observations.sort((left, right) =>
     left.target_id.localeCompare(right.target_id),
   );
+}
+
+async function probeTarget(target: TrackerTarget): Promise<ProbeSet> {
+  const [A, B, C, D, E] = await Promise.all([
+    probeFromNode(target.hostname, STANDARD_SPECS.A),
+    probeFromNode(target.hostname, STANDARD_SPECS.B),
+    probeFromNode(target.hostname, STANDARD_SPECS.C),
+    probeFromNode(target.hostname, STANDARD_SPECS.D),
+    probeFromNode(target.hostname, STANDARD_SPECS.E),
+  ]);
+  return { A, B, C, D, E };
+}
+
+function failedProbeSet(message: string): ProbeSet {
+  const failed: ProbeOutcome = { kind: "error", message };
+  return { A: failed, B: failed, C: failed, D: failed, E: failed };
+}
+
+function isTransientProbeSet(probes: ProbeSet): boolean {
+  const outcomes = Object.values(probes);
+  return outcomes.every((outcome) =>
+    outcome.kind === "timeout" ||
+    outcome.kind === "closed" ||
+    outcome.kind === "error",
+  );
+}
+
+function scanConcurrency(): number {
+  const value = Number(process.env.TRACKER_CONCURRENCY ?? "3");
+  return Number.isInteger(value) && value > 0 ? Math.min(value, 16) : 3;
+}
+
+function scanAttempts(): number {
+  const value = Number(process.env.TRACKER_ATTEMPTS ?? "3");
+  return Number.isInteger(value) && value > 0 ? Math.min(value, 5) : 3;
+}
+
+function backoffMs(attempt: number): number {
+  const base = Number(process.env.TRACKER_RETRY_BASE_MS ?? "1500");
+  const jitter = Math.floor(Math.random() * 250);
+  return Math.max(0, base) * 2 ** (attempt - 1) + jitter;
+}
+
+function sleep(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
 export function buildPayload(
@@ -122,30 +128,3 @@ export function buildPayload(
   };
 }
 
-function selectedLabel(outcome: ProbeOutcome): string | null {
-  if (outcome.kind === "hrr") {
-    return outcome.selectedGroup === undefined
-      ? "hrr"
-      : `hrr:${groupName(outcome.selectedGroup)}`;
-  }
-
-  const group = selectedGroup(outcome);
-  if (group !== undefined) return groupName(group);
-
-  switch (outcome.kind) {
-    case "tls12":
-      return "tls1.2";
-    case "alert":
-      return `alert:${outcome.alertDescription ?? "?"}`;
-    case "timeout":
-      return "timeout";
-    case "blocked":
-      return "blocked";
-    case "closed":
-      return "closed";
-    case "error":
-      return "error";
-    default:
-      return null;
-  }
-}

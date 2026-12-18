@@ -6,5 +6,13 @@
     "short_name": "GitHub 托管",
     "short_name_en": "GitHub-hosted",
     "default": true
+  },
+  {
+    "id": "cloudflare-edge",
+    "name": "Cloudflare 边缘",
+    "name_en": "Cloudflare edge",
+    "short_name": "Cloudflare",
+    "short_name_en": "Cloudflare",
+    "default": false
   }
 ]

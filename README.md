@@ -11,6 +11,10 @@ GitHub Actions 每天运行扫描并提交数据。每次提交只包含当天�
 `latest.json`。Workflow 使用 GitHub 自动提供的 `GITHUB_TOKEN`，不需要额外
 配置 Token。
 
+连续 3 次待判定的目标会暂停 GitHub 扫描，改由 Cloudflare Worker 边缘补扫；
+这些目标在 `latest.json` 中沿用最近一次观测，不会从页面和历史中消失。
+暂停 7 天后 GitHub 会重新尝试一次。
+
 本机 pycron 每周更新一次 `data/keepalive.json`，让公开仓库保持活动，防止
 GitHub 因长期没有仓库活动而禁用定时工作流。它不扫描网站，也不生成观测数据。
 

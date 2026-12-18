@@ -57,7 +57,7 @@ export function probeFromNode(
 export function probeOnceFromNode(
   host: string,
   spec: ProbeSpec,
-  timeoutMs = 4000,
+  timeoutMs = 8000,
 ): Promise<ProbeOutcome> {
   return executeProbeOnce(
     host,

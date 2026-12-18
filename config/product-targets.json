@@ -1,0 +1,380 @@
+[
+  {
+    "id": "qq",
+    "slug": "qq",
+    "name": "QQ",
+    "name_en": "QQ",
+    "hostname": "qq.com",
+    "category": "product",
+    "owner": "腾讯"
+  },
+  {
+    "id": "weixin",
+    "slug": "weixin",
+    "name": "微信",
+    "name_en": "WeChat",
+    "hostname": "weixin.com",
+    "category": "product",
+    "owner": "腾讯"
+  },
+  {
+    "id": "douyin",
+    "slug": "douyin",
+    "name": "抖音",
+    "name_en": "Douyin",
+    "hostname": "douyin.com",
+    "category": "product",
+    "owner": "字节跳动"
+  },
+  {
+    "id": "toutiao",
+    "slug": "toutiao",
+    "name": "今日头条",
+    "name_en": "Toutiao",
+    "hostname": "toutiao.com",
+    "category": "product",
+    "owner": "字节跳动"
+  },
+  {
+    "id": "xiaohongshu",
+    "slug": "xiaohongshu",
+    "name": "小红书",
+    "name_en": "Xiaohongshu",
+    "hostname": "xiaohongshu.com",
+    "category": "product",
+    "owner": "小红书"
+  },
+  {
+    "id": "bilibili",
+    "slug": "bilibili",
+    "name": "哔哩哔哩",
+    "name_en": "Bilibili",
+    "hostname": "bilibili.com",
+    "category": "product",
+    "owner": "哔哩哔哩"
+  },
+  {
+    "id": "taobao",
+    "slug": "taobao",
+    "name": "淘宝",
+    "name_en": "Taobao",
+    "hostname": "taobao.com",
+    "category": "product",
+    "owner": "阿里巴巴"
+  },
+  {
+    "id": "tmall",
+    "slug": "tmall",
+    "name": "天猫",
+    "name_en": "Tmall",
+    "hostname": "tmall.com",
+    "category": "product",
+    "owner": "阿里巴巴"
+  },
+  {
+    "id": "alipay",
+    "slug": "alipay",
+    "name": "支付宝",
+    "name_en": "Alipay",
+    "hostname": "alipay.com",
+    "category": "product",
+    "owner": "蚂蚁集团"
+  },
+  {
+    "id": "pinduoduo",
+    "slug": "pinduoduo",
+    "name": "拼多多",
+    "name_en": "Pinduoduo",
+    "hostname": "pinduoduo.com",
+    "category": "product",
+    "owner": "拼多多"
+  },
+  {
+    "id": "163",
+    "slug": "163",
+    "name": "网易163",
+    "name_en": "NetEase 163",
+    "hostname": "163.com",
+    "category": "product",
+    "owner": "网易"
+  },
+  {
+    "id": "weibo",
+    "slug": "weibo",
+    "name": "微博",
+    "name_en": "Weibo",
+    "hostname": "weibo.com",
+    "category": "product",
+    "owner": "微博"
+  },
+  {
+    "id": "zhihu",
+    "slug": "zhihu",
+    "name": "知乎",
+    "name_en": "Zhihu",
+    "hostname": "zhihu.com",
+    "category": "product",
+    "owner": "知乎"
+  },
+  {
+    "id": "kuaishou",
+    "slug": "kuaishou",
+    "name": "快手",
+    "name_en": "Kuaishou",
+    "hostname": "kuaishou.com",
+    "category": "product",
+    "owner": "快手"
+  },
+  {
+    "id": "iqiyi",
+    "slug": "iqiyi",
+    "name": "爱奇艺",
+    "name_en": "iQIYI",
+    "hostname": "iqiyi.com",
+    "category": "product",
+    "owner": "爱奇艺"
+  },
+  {
+    "id": "youku",
+    "slug": "youku",
+    "name": "优酷",
+    "name_en": "Youku",
+    "hostname": "youku.com",
+    "category": "product",
+    "owner": "阿里巴巴"
+  },
+  {
+    "id": "ctrip",
+    "slug": "ctrip",
+    "name": "携程",
+    "name_en": "Ctrip",
+    "hostname": "ctrip.com",
+    "category": "product",
+    "owner": "携程"
+  },
+  {
+    "id": "youtube",
+    "slug": "youtube",
+    "name": "YouTube",
+    "name_en": "YouTube",
+    "hostname": "youtube.com",
+    "category": "product",
+    "owner": "Google"
+  },
+  {
+    "id": "facebook",
+    "slug": "facebook",
+    "name": "Facebook",
+    "name_en": "Facebook",
+    "hostname": "facebook.com",
+    "category": "product",
+    "owner": "Meta"
+  },
+  {
+    "id": "instagram",
+    "slug": "instagram",
+    "name": "Instagram",
+    "name_en": "Instagram",
+    "hostname": "instagram.com",
+    "category": "product",
+    "owner": "Meta"
+  },
+  {
+    "id": "whatsapp",
+    "slug": "whatsapp",
+    "name": "WhatsApp",
+    "name_en": "WhatsApp",
+    "hostname": "whatsapp.com",
+    "category": "product",
+    "owner": "Meta"
+  },
+  {
+    "id": "linkedin",
+    "slug": "linkedin",
+    "name": "LinkedIn",
+    "name_en": "LinkedIn",
+    "hostname": "linkedin.com",
+    "category": "product",
+    "owner": "Microsoft"
+  },
+  {
+    "id": "x",
+    "slug": "x",
+    "name": "X",
+    "name_en": "X",
+    "hostname": "x.com",
+    "category": "product",
+    "owner": "xAI"
+  },
+  {
+    "id": "tiktok",
+    "slug": "tiktok",
+    "name": "TikTok",
+    "name_en": "TikTok",
+    "hostname": "tiktok.com",
+    "category": "product",
+    "owner": "字节跳动"
+  },
+  {
+    "id": "reddit",
+    "slug": "reddit",
+    "name": "Reddit",
+    "name_en": "Reddit",
+    "hostname": "reddit.com",
+    "category": "product",
+    "owner": "Reddit"
+  },
+  {
+    "id": "wikipedia",
+    "slug": "wikipedia",
+    "name": "Wikipedia",
+    "name_en": "Wikipedia",
+    "hostname": "wikipedia.org",
+    "category": "product",
+    "owner": "Wikimedia"
+  },
+  {
+    "id": "bing",
+    "slug": "bing",
+    "name": "Bing",
+    "name_en": "Bing",
+    "hostname": "bing.com",
+    "category": "product",
+    "owner": "Microsoft"
+  },
+  {
+    "id": "office",
+    "slug": "office",
+    "name": "Microsoft 365",
+    "name_en": "Microsoft 365",
+    "hostname": "office.com",
+    "category": "product",
+    "owner": "Microsoft"
+  },
+  {
+    "id": "chatgpt",
+    "slug": "chatgpt",
+    "name": "ChatGPT",
+    "name_en": "ChatGPT",
+    "hostname": "chatgpt.com",
+    "category": "product",
+    "owner": "OpenAI"
+  },
+  {
+    "id": "claude",
+    "slug": "claude",
+    "name": "Claude",
+    "name_en": "Claude",
+    "hostname": "claude.ai",
+    "category": "product",
+    "owner": "Anthropic"
+  },
+  {
+    "id": "gemini",
+    "slug": "gemini",
+    "name": "Gemini",
+    "name_en": "Gemini",
+    "hostname": "gemini.google.com",
+    "category": "product",
+    "owner": "Google"
+  },
+  {
+    "id": "perplexity",
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "name_en": "Perplexity",
+    "hostname": "perplexity.ai",
+    "category": "product",
+    "owner": "Perplexity"
+  },
+  {
+    "id": "grok",
+    "slug": "grok",
+    "name": "Grok",
+    "name_en": "Grok",
+    "hostname": "grok.com",
+    "category": "product",
+    "owner": "xAI"
+  },
+  {
+    "id": "copilot",
+    "slug": "copilot",
+    "name": "Microsoft Copilot",
+    "name_en": "Microsoft Copilot",
+    "hostname": "copilot.microsoft.com",
+    "category": "product",
+    "owner": "Microsoft"
+  },
+  {
+    "id": "spotify",
+    "slug": "spotify",
+    "name": "Spotify",
+    "name_en": "Spotify",
+    "hostname": "spotify.com",
+    "category": "product",
+    "owner": "Spotify"
+  },
+  {
+    "id": "zoom",
+    "slug": "zoom",
+    "name": "Zoom",
+    "name_en": "Zoom",
+    "hostname": "zoom.us",
+    "category": "product",
+    "owner": "Zoom"
+  },
+  {
+    "id": "twitch",
+    "slug": "twitch",
+    "name": "Twitch",
+    "name_en": "Twitch",
+    "hostname": "twitch.tv",
+    "category": "product",
+    "owner": "Amazon"
+  },
+  {
+    "id": "discord",
+    "slug": "discord",
+    "name": "Discord",
+    "name_en": "Discord",
+    "hostname": "discord.com",
+    "category": "product",
+    "owner": "Discord"
+  },
+  {
+    "id": "kimi",
+    "slug": "kimi",
+    "name": "Kimi",
+    "name_en": "Kimi",
+    "hostname": "kimi.com",
+    "category": "product",
+    "owner": "月之暗面"
+  },
+  {
+    "id": "doubao",
+    "slug": "doubao",
+    "name": "豆包",
+    "name_en": "Doubao",
+    "hostname": "doubao.com",
+    "category": "product",
+    "owner": "字节跳动"
+  },
+  {
+    "id": "tongyi",
+    "slug": "tongyi",
+    "name": "通义",
+    "name_en": "Tongyi",
+    "hostname": "tongyi.aliyun.com",
+    "category": "product",
+    "owner": "阿里巴巴"
+  },
+  {
+    "id": "chatglm",
+    "slug": "chatglm",
+    "name": "智谱清言",
+    "name_en": "ChatGLM",
+    "hostname": "chatglm.cn",
+    "category": "product",
+    "owner": "智谱"
+  }
+]

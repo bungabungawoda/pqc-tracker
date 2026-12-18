@@ -18,7 +18,12 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
+    env:
+      TRACKER_CONCURRENCY: "3"
+      TRACKER_ATTEMPTS: "3"
+      TRACKER_RETRY_BASE_MS: "1500"
+      TRACKER_PROBE_TIMEOUT_MS: "8000"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

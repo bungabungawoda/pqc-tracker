@@ -75,6 +75,7 @@ export function classify(results: ProbeSet): Verdict {
       (outcome) =>
         outcome.kind === "error" ||
         outcome.kind === "timeout" ||
+        outcome.kind === "unreachable" ||
         outcome.kind === "closed",
     )
   ) {
