@@ -36,76 +36,22 @@
     "owner": "字节跳动"
   },
   {
-    "id": "xiaohongshu",
-    "slug": "xiaohongshu",
-    "name": "小红书",
-    "name_en": "Xiaohongshu",
-    "hostname": "xiaohongshu.com",
+    "id": "douban",
+    "slug": "douban",
+    "name": "豆瓣",
+    "name_en": "Douban",
+    "hostname": "douban.com",
     "category": "product",
-    "owner": "小红书"
+    "owner": "豆瓣"
   },
   {
-    "id": "bilibili",
-    "slug": "bilibili",
-    "name": "哔哩哔哩",
-    "name_en": "Bilibili",
-    "hostname": "bilibili.com",
+    "id": "sina",
+    "slug": "sina",
+    "name": "新浪",
+    "name_en": "Sina",
+    "hostname": "sina.com.cn",
     "category": "product",
-    "owner": "哔哩哔哩"
-  },
-  {
-    "id": "taobao",
-    "slug": "taobao",
-    "name": "淘宝",
-    "name_en": "Taobao",
-    "hostname": "taobao.com",
-    "category": "product",
-    "owner": "阿里巴巴"
-  },
-  {
-    "id": "tmall",
-    "slug": "tmall",
-    "name": "天猫",
-    "name_en": "Tmall",
-    "hostname": "tmall.com",
-    "category": "product",
-    "owner": "阿里巴巴"
-  },
-  {
-    "id": "alipay",
-    "slug": "alipay",
-    "name": "支付宝",
-    "name_en": "Alipay",
-    "hostname": "alipay.com",
-    "category": "product",
-    "owner": "蚂蚁集团"
-  },
-  {
-    "id": "pinduoduo",
-    "slug": "pinduoduo",
-    "name": "拼多多",
-    "name_en": "Pinduoduo",
-    "hostname": "pinduoduo.com",
-    "category": "product",
-    "owner": "拼多多"
-  },
-  {
-    "id": "163",
-    "slug": "163",
-    "name": "网易163",
-    "name_en": "NetEase 163",
-    "hostname": "163.com",
-    "category": "product",
-    "owner": "网易"
-  },
-  {
-    "id": "weibo",
-    "slug": "weibo",
-    "name": "微博",
-    "name_en": "Weibo",
-    "hostname": "weibo.com",
-    "category": "product",
-    "owner": "微博"
+    "owner": "新浪"
   },
   {
     "id": "zhihu",
@@ -115,15 +61,6 @@
     "hostname": "zhihu.com",
     "category": "product",
     "owner": "知乎"
-  },
-  {
-    "id": "kuaishou",
-    "slug": "kuaishou",
-    "name": "快手",
-    "name_en": "Kuaishou",
-    "hostname": "kuaishou.com",
-    "category": "product",
-    "owner": "快手"
   },
   {
     "id": "iqiyi",
@@ -153,6 +90,60 @@
     "owner": "携程"
   },
   {
+    "id": "qunar",
+    "slug": "qunar",
+    "name": "去哪儿",
+    "name_en": "Qunar",
+    "hostname": "qunar.com",
+    "category": "product",
+    "owner": "携程"
+  },
+  {
+    "id": "vip",
+    "slug": "vip",
+    "name": "唯品会",
+    "name_en": "Vipshop",
+    "hostname": "vip.com",
+    "category": "product",
+    "owner": "唯品会"
+  },
+  {
+    "id": "taobao",
+    "slug": "taobao",
+    "name": "淘宝",
+    "name_en": "Taobao",
+    "hostname": "taobao.com",
+    "category": "product",
+    "owner": "阿里巴巴"
+  },
+  {
+    "id": "tmall",
+    "slug": "tmall",
+    "name": "天猫",
+    "name_en": "Tmall",
+    "hostname": "tmall.com",
+    "category": "product",
+    "owner": "阿里巴巴"
+  },
+  {
+    "id": "alipay",
+    "slug": "alipay",
+    "name": "支付宝",
+    "name_en": "Alipay",
+    "hostname": "alipay.com",
+    "category": "product",
+    "owner": "蚂蚁集团"
+  },
+  {
+    "id": "163",
+    "slug": "163",
+    "name": "网易163",
+    "name_en": "NetEase 163",
+    "hostname": "163.com",
+    "category": "product",
+    "owner": "网易"
+  },
+  {
     "id": "youtube",
     "slug": "youtube",
     "name": "YouTube",
@@ -180,22 +171,13 @@
     "owner": "Meta"
   },
   {
-    "id": "whatsapp",
-    "slug": "whatsapp",
-    "name": "WhatsApp",
-    "name_en": "WhatsApp",
-    "hostname": "whatsapp.com",
+    "id": "threads",
+    "slug": "threads",
+    "name": "Threads",
+    "name_en": "Threads",
+    "hostname": "threads.net",
     "category": "product",
     "owner": "Meta"
-  },
-  {
-    "id": "linkedin",
-    "slug": "linkedin",
-    "name": "LinkedIn",
-    "name_en": "LinkedIn",
-    "hostname": "linkedin.com",
-    "category": "product",
-    "owner": "Microsoft"
   },
   {
     "id": "x",
@@ -216,6 +198,42 @@
     "owner": "字节跳动"
   },
   {
+    "id": "snapchat",
+    "slug": "snapchat",
+    "name": "Snapchat",
+    "name_en": "Snapchat",
+    "hostname": "snapchat.com",
+    "category": "product",
+    "owner": "Snap"
+  },
+  {
+    "id": "telegram",
+    "slug": "telegram",
+    "name": "Telegram",
+    "name_en": "Telegram",
+    "hostname": "telegram.org",
+    "category": "product",
+    "owner": "Telegram"
+  },
+  {
+    "id": "whatsapp",
+    "slug": "whatsapp",
+    "name": "WhatsApp",
+    "name_en": "WhatsApp",
+    "hostname": "whatsapp.com",
+    "category": "product",
+    "owner": "Meta"
+  },
+  {
+    "id": "linkedin",
+    "slug": "linkedin",
+    "name": "LinkedIn",
+    "name_en": "LinkedIn",
+    "hostname": "linkedin.com",
+    "category": "product",
+    "owner": "Microsoft"
+  },
+  {
     "id": "reddit",
     "slug": "reddit",
     "name": "Reddit",
@@ -223,6 +241,15 @@
     "hostname": "reddit.com",
     "category": "product",
     "owner": "Reddit"
+  },
+  {
+    "id": "pinterest",
+    "slug": "pinterest",
+    "name": "Pinterest",
+    "name_en": "Pinterest",
+    "hostname": "pinterest.com",
+    "category": "product",
+    "owner": "Pinterest"
   },
   {
     "id": "wikipedia",
@@ -342,6 +369,15 @@
     "owner": "Discord"
   },
   {
+    "id": "shopify",
+    "slug": "shopify",
+    "name": "Shopify",
+    "name_en": "Shopify",
+    "hostname": "shopify.com",
+    "category": "product",
+    "owner": "Shopify"
+  },
+  {
     "id": "kimi",
     "slug": "kimi",
     "name": "Kimi",
@@ -376,5 +412,14 @@
     "hostname": "chatglm.cn",
     "category": "product",
     "owner": "智谱"
+  },
+  {
+    "id": "hailuo",
+    "slug": "hailuo",
+    "name": "海螺 AI",
+    "name_en": "Hailuo AI",
+    "hostname": "hailuoai.com",
+    "category": "product",
+    "owner": "MiniMax"
   }
 ]

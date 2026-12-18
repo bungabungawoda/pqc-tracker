@@ -56,6 +56,78 @@
     "category": "domestic-internet"
   },
   {
+    "id": "kuaishou-company",
+    "slug": "kuaishou-company",
+    "name": "快手",
+    "name_en": "Kuaishou",
+    "hostname": "kuaishou.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "didi",
+    "slug": "didi",
+    "name": "滴滴",
+    "name_en": "DiDi",
+    "hostname": "didiglobal.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "xiaohongshu-company",
+    "slug": "xiaohongshu-company",
+    "name": "小红书",
+    "name_en": "Xiaohongshu",
+    "hostname": "xiaohongshu.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "weibo-company",
+    "slug": "weibo-company",
+    "name": "微博",
+    "name_en": "Weibo",
+    "hostname": "weibo.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "pinduoduo-company",
+    "slug": "pinduoduo-company",
+    "name": "拼多多",
+    "name_en": "Pinduoduo",
+    "hostname": "pinduoduo.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "bilibili-company",
+    "slug": "bilibili-company",
+    "name": "哔哩哔哩",
+    "name_en": "Bilibili",
+    "hostname": "bilibili.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "ctrip-company",
+    "slug": "ctrip-company",
+    "name": "携程",
+    "name_en": "Trip.com Group",
+    "hostname": "trip.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "ant-group",
+    "slug": "ant-group",
+    "name": "蚂蚁集团",
+    "name_en": "Ant Group",
+    "hostname": "antgroup.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "sohu",
+    "slug": "sohu",
+    "name": "搜狐",
+    "name_en": "Sohu",
+    "hostname": "sohu.com",
+    "category": "domestic-internet"
+  },
+  {
     "id": "google",
     "slug": "google",
     "name": "Google",
@@ -109,6 +181,22 @@
     "name": "GitHub",
     "name_en": "GitHub",
     "hostname": "github.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "ebay",
+    "slug": "ebay",
+    "name": "eBay",
+    "name_en": "eBay",
+    "hostname": "ebay.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "paypal",
+    "slug": "paypal",
+    "name": "PayPal",
+    "name_en": "PayPal",
+    "hostname": "paypal.com",
     "category": "international-internet"
   },
   {
@@ -221,6 +309,14 @@
     "name": "xAI",
     "name_en": "xAI",
     "hostname": "x.ai",
+    "category": "ai-models"
+  },
+  {
+    "id": "minimax",
+    "slug": "minimax",
+    "name": "MiniMax",
+    "name_en": "MiniMax",
+    "hostname": "minimax.io",
     "category": "ai-models"
   }
 ]
