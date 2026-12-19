@@ -7,6 +7,9 @@ on:
   push:
     paths:
       - ".github/workflows/update-data.yml"
+      - "config/**"
+      - "src/tracker/**"
+      - "scripts/tracker/**"
 
 permissions:
   contents: write
