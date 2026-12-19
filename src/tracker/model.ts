@@ -1,6 +1,6 @@
 import targetsData from "../../config/tracker-targets.json";
 import productData from "../../config/product-targets.json";
-import trafficData from "../../config/traffic-top100.json";
+import popularityData from "../../config/brand-popularity-top100.json";
 import vantagesData from "../../config/tracker-vantages.json";
 
 export type TrackerCategory =
@@ -9,7 +9,7 @@ export type TrackerCategory =
   | "ai-cloud"
   | "ai-models"
   | "product"
-  | "traffic-top100";
+  | "brand-top100";
 
 export interface TrackerTarget {
   id: string;
@@ -29,38 +29,43 @@ export interface TrackerVantage {
   default: boolean;
 }
 
-export interface TrafficTopEntry {
+export interface BrandPopularityEntry {
   rank: number;
   hostname: string;
+  name: string;
+  name_en: string;
 }
 
-export interface TrafficTopList {
+export interface BrandPopularityTopList {
   source: {
     name: string;
-    list_id: string;
-    created_on: string;
-    url: string;
-    combination_method: string;
-    providers: string[];
+    period_start: string;
+    period_end: string;
+    projects: string[];
+    access: string;
+    generated_on: string;
+    description: string;
   };
-  targets: TrafficTopEntry[];
+  targets: BrandPopularityEntry[];
 }
 
-export const TRAFFIC_TOP100 = trafficData as TrafficTopList;
+export const BRAND_POPULARITY_TOP100 =
+  popularityData as BrandPopularityTopList;
 export const TRACKER_TARGETS = targetsData as TrackerTarget[];
 export const PRODUCT_TARGETS = productData as TrackerTarget[];
 export const TRACKER_VANTAGES = vantagesData as TrackerVantage[];
 
-const TRAFFIC_TARGETS: TrackerTarget[] = TRAFFIC_TOP100.targets.map(
+const BRAND_POPULARITY_TARGETS: TrackerTarget[] =
+  BRAND_POPULARITY_TOP100.targets.map(
   (entry) => {
-    const slug = `top-${entry.rank}-${entry.hostname.replace(/[^a-z0-9]+/gi, "-")}`;
+    const slug = `brand-${entry.rank}-${entry.hostname.replace(/[^a-z0-9]+/gi, "-")}`;
     return {
-      id: `traffic-${entry.rank}`,
+      id: `brand-${entry.rank}`,
       slug,
-      name: `${entry.hostname}（Tranco #${entry.rank}）`,
-      name_en: `${entry.hostname} (Tranco #${entry.rank})`,
+      name: entry.name,
+      name_en: entry.name_en,
       hostname: entry.hostname,
-      category: "traffic-top100" as const,
+      category: "brand-top100" as const,
     };
   },
 );
@@ -68,7 +73,7 @@ const TRAFFIC_TARGETS: TrackerTarget[] = TRAFFIC_TOP100.targets.map(
 export const ALL_TARGETS: TrackerTarget[] = dedupeTargets([
   ...TRACKER_TARGETS,
   ...PRODUCT_TARGETS,
-  ...TRAFFIC_TARGETS,
+  ...BRAND_POPULARITY_TARGETS,
 ]);
 
 export const TRACKER_SCAN_TARGETS = ALL_TARGETS;
