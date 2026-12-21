@@ -13,7 +13,7 @@ const target: TrackerTarget = {
   name: "OpenAI",
   name_en: "OpenAI",
   hostname: "openai.com",
-  category: "ai-models",
+  category: "international-internet",
 };
 
 function run(

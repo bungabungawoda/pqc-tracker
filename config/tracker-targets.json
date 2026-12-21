@@ -438,5 +438,405 @@
     "name_en": "MiniMax",
     "hostname": "minimax.io",
     "category": "domestic-internet"
+  },
+  {
+    "id": "brand-7",
+    "slug": "brand-7-roblox-com",
+    "name": "Roblox",
+    "name_en": "Roblox",
+    "hostname": "roblox.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-10",
+    "slug": "brand-10-nvidia-com",
+    "name": "Nvidia",
+    "name_en": "Nvidia",
+    "hostname": "nvidia.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-12",
+    "slug": "brand-12-gmail-com",
+    "name": "Gmail",
+    "name_en": "Gmail",
+    "hostname": "gmail.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-22",
+    "slug": "brand-22-canva-com",
+    "name": "Canva",
+    "name_en": "Canva",
+    "hostname": "canva.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-23",
+    "slug": "brand-23-twitter-com",
+    "name": "Twitter",
+    "name_en": "Twitter",
+    "hostname": "twitter.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-26",
+    "slug": "brand-26-android-com",
+    "name": "Android",
+    "name_en": "Android",
+    "hostname": "android.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-28",
+    "slug": "brand-28-oracle-com",
+    "name": "Oracle",
+    "name_en": "Oracle",
+    "hostname": "oracle.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-31",
+    "slug": "brand-31-yahoo-com",
+    "name": "Yahoo",
+    "name_en": "Yahoo",
+    "hostname": "yahoo.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-32",
+    "slug": "brand-32-walmart-com",
+    "name": "Walmart",
+    "name_en": "Walmart",
+    "hostname": "walmart.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-38",
+    "slug": "brand-38-windows-com",
+    "name": "Windows",
+    "name_en": "Windows",
+    "hostname": "windows.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-39",
+    "slug": "brand-39-ibm-com",
+    "name": "IBM",
+    "name_en": "IBM",
+    "hostname": "ibm.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-40",
+    "slug": "brand-40-primevideo-com",
+    "name": "Amazon Prime Video",
+    "name_en": "Amazon Prime Video",
+    "hostname": "primevideo.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-43",
+    "slug": "brand-43-xbox-com",
+    "name": "Xbox",
+    "name_en": "Xbox",
+    "hostname": "xbox.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-45",
+    "slug": "brand-45-huggingface-co",
+    "name": "Hugging Face",
+    "name_en": "Hugging Face",
+    "hostname": "huggingface.co",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-46",
+    "slug": "brand-46-amd-com",
+    "name": "AMD",
+    "name_en": "AMD",
+    "hostname": "amd.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-47",
+    "slug": "brand-47-disneyplus-com",
+    "name": "Disney+",
+    "name_en": "Disney+",
+    "hostname": "disneyplus.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-49",
+    "slug": "brand-49-hulu-com",
+    "name": "Hulu",
+    "name_en": "Hulu",
+    "hostname": "hulu.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-50",
+    "slug": "brand-50-uber-com",
+    "name": "Uber",
+    "name_en": "Uber",
+    "hostname": "uber.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-51",
+    "slug": "brand-51-salesforce-com",
+    "name": "Salesforce",
+    "name_en": "Salesforce",
+    "hostname": "salesforce.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-54",
+    "slug": "brand-54-temu-com",
+    "name": "Temu",
+    "name_en": "Temu",
+    "hostname": "temu.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "brand-55",
+    "slug": "brand-55-intel-com",
+    "name": "Intel",
+    "name_en": "Intel",
+    "hostname": "intel.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-56",
+    "slug": "brand-56-lenovo-com",
+    "name": "联想",
+    "name_en": "Lenovo",
+    "hostname": "lenovo.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "brand-58",
+    "slug": "brand-58-cloudflare-com",
+    "name": "Cloudflare",
+    "name_en": "Cloudflare",
+    "hostname": "cloudflare.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-60",
+    "slug": "brand-60-aws-amazon-com",
+    "name": "Amazon Web Services",
+    "name_en": "Amazon Web Services",
+    "hostname": "aws.amazon.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-61",
+    "slug": "brand-61-airbnb-com",
+    "name": "Airbnb",
+    "name_en": "Airbnb",
+    "hostname": "airbnb.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-64",
+    "slug": "brand-64-bsky-app",
+    "name": "Bluesky",
+    "name_en": "Bluesky",
+    "hostname": "bsky.app",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-65",
+    "slug": "brand-65-deepmind-google",
+    "name": "Google DeepMind",
+    "name_en": "Google DeepMind",
+    "hostname": "deepmind.google",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-66",
+    "slug": "brand-66-shein-com",
+    "name": "Shein",
+    "name_en": "Shein",
+    "hostname": "shein.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "brand-67",
+    "slug": "brand-67-sap-com",
+    "name": "SAP",
+    "name_en": "SAP",
+    "hostname": "sap.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-69",
+    "slug": "brand-69-qwen-ai",
+    "name": "通义千问",
+    "name_en": "Qwen",
+    "hostname": "qwen.ai",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "brand-71",
+    "slug": "brand-71-character-ai",
+    "name": "Character.AI",
+    "name_en": "Character.AI",
+    "hostname": "character.ai",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-73",
+    "slug": "brand-73-cisco-com",
+    "name": "Cisco",
+    "name_en": "Cisco",
+    "hostname": "cisco.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-74",
+    "slug": "brand-74-elevenlabs-io",
+    "name": "ElevenLabs",
+    "name_en": "ElevenLabs",
+    "hostname": "elevenlabs.io",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-76",
+    "slug": "brand-76-icloud-com",
+    "name": "iCloud",
+    "name_en": "iCloud",
+    "hostname": "icloud.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-77",
+    "slug": "brand-77-oppo-com",
+    "name": "OPPO",
+    "name_en": "OPPO",
+    "hostname": "oppo.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "brand-78",
+    "slug": "brand-78-adobe-com",
+    "name": "Adobe",
+    "name_en": "Adobe",
+    "hostname": "adobe.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-80",
+    "slug": "brand-80-figma-com",
+    "name": "Figma",
+    "name_en": "Figma",
+    "hostname": "figma.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-82",
+    "slug": "brand-82-slack-com",
+    "name": "Slack",
+    "name_en": "Slack",
+    "hostname": "slack.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-83",
+    "slug": "brand-83-weixin-qq-com",
+    "name": "微信",
+    "name_en": "WeChat",
+    "hostname": "weixin.qq.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "brand-84",
+    "slug": "brand-84-midjourney-com",
+    "name": "Midjourney",
+    "name_en": "Midjourney",
+    "hostname": "midjourney.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-85",
+    "slug": "brand-85-azure-com",
+    "name": "Microsoft Azure",
+    "name_en": "Microsoft Azure",
+    "hostname": "azure.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-86",
+    "slug": "brand-86-vivo-com",
+    "name": "Vivo",
+    "name_en": "Vivo",
+    "hostname": "vivo.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "brand-87",
+    "slug": "brand-87-aliexpress-com",
+    "name": "AliExpress",
+    "name_en": "AliExpress",
+    "hostname": "aliexpress.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "brand-89",
+    "slug": "brand-89-booking-com",
+    "name": "Booking.com",
+    "name_en": "Booking.com",
+    "hostname": "booking.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-90",
+    "slug": "brand-90-honor-com",
+    "name": "荣耀终端",
+    "name_en": "Honor",
+    "hostname": "honor.com",
+    "category": "domestic-internet"
+  },
+  {
+    "id": "brand-92",
+    "slug": "brand-92-notion-so",
+    "name": "Notion",
+    "name_en": "Notion",
+    "hostname": "notion.so",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-94",
+    "slug": "brand-94-akamai-com",
+    "name": "Akamai",
+    "name_en": "Akamai",
+    "hostname": "akamai.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-96",
+    "slug": "brand-96-mastodon-social",
+    "name": "Mastodon",
+    "name_en": "Mastodon",
+    "hostname": "mastodon.social",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-98",
+    "slug": "brand-98-dropbox-com",
+    "name": "Dropbox",
+    "name_en": "Dropbox",
+    "hostname": "dropbox.com",
+    "category": "international-internet"
+  },
+  {
+    "id": "brand-100",
+    "slug": "brand-100-expedia-com",
+    "name": "Expedia",
+    "name_en": "Expedia",
+    "hostname": "expedia.com",
+    "category": "international-internet"
   }
 ]
