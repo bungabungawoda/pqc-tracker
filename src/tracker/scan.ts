@@ -1,8 +1,14 @@
+import { lookup, resolve4 } from "node:dns/promises";
+import { mapWithConcurrency } from "../concurrency";
+import { resolveIpv4 } from "../dns";
 import type { ProbeSet } from "../classify";
 import type { ProbeOutcome } from "../types";
 import type { TrackerTarget } from "./model";
 import { probeFromNode } from "./node-probe";
-import { buildObservation } from "./observation";
+import {
+  buildObservation,
+  type AddressProbeSet,
+} from "./observation";
 import { TRACKER_SCANNER_VERSION } from "../version";
 import { STANDARD_SPECS } from "../specs";
 import type {
@@ -16,26 +22,28 @@ export async function scanTarget(
   target: TrackerTarget,
 ): Promise<TrackerObservationInput> {
   const started = Date.now();
-  const attempts = scanAttempts();
-  let probes: ProbeSet | null = null;
 
   try {
-    for (let attempt = 1; attempt <= attempts; attempt += 1) {
-      probes = await probeTarget(target);
-      if (!isTransientProbeSet(probes) || attempt === attempts) break;
-      await sleep(backoffMs(attempt));
-    }
-  } catch (error) {
-    const message = error instanceof Error ? error.message : String(error);
-    probes = failedProbeSet(message);
+    const addresses = await resolveAddresses(target.hostname);
+    const results = await mapWithConcurrency(
+      addresses,
+      ADDRESS_CONCURRENCY,
+      (address) => probeAddress(target, address),
+    );
+    return buildObservation(
+      target,
+      results,
+      new Date().toISOString(),
+      Date.now() - started,
+    );
+  } catch {
+    return buildObservation(
+      target,
+      [],
+      new Date().toISOString(),
+      Date.now() - started,
+    );
   }
-
-  return buildObservation(
-    target,
-    probes ?? failedProbeSet("probe did not produce a result"),
-    new Date().toISOString(),
-    Date.now() - started,
-  );
 }
 
 export async function scanTargets(
@@ -61,16 +69,69 @@ export async function scanTargets(
   );
 }
 
-async function probeTarget(target: TrackerTarget): Promise<ProbeSet> {
+async function probeAddress(
+  target: TrackerTarget,
+  address: string,
+): Promise<AddressProbeSet> {
+  const started = Date.now();
+  const attempts = scanAttempts();
+  let probes: ProbeSet | null = null;
+
+  for (let attempt = 1; attempt <= attempts; attempt += 1) {
+    try {
+      probes = await probeTargetAddress(target.hostname, address);
+    } catch (error) {
+      const message = error instanceof Error ? error.message : String(error);
+      probes = failedProbeSet(message);
+    }
+    if (!isTransientProbeSet(probes) || attempt === attempts) break;
+    await sleep(backoffMs(attempt));
+  }
+
+  return {
+    address,
+    probes: probes ?? failedProbeSet("probe did not produce a result"),
+    latencyMs: Date.now() - started,
+  };
+}
+
+async function probeTargetAddress(
+  host: string,
+  address: string,
+): Promise<ProbeSet> {
   const [A, B, C, D, E] = await Promise.all([
-    probeFromNode(target.hostname, STANDARD_SPECS.A),
-    probeFromNode(target.hostname, STANDARD_SPECS.B),
-    probeFromNode(target.hostname, STANDARD_SPECS.C),
-    probeFromNode(target.hostname, STANDARD_SPECS.D),
-    probeFromNode(target.hostname, STANDARD_SPECS.E),
+    probeFromNode(host, STANDARD_SPECS.A, address),
+    probeFromNode(host, STANDARD_SPECS.B, address),
+    probeFromNode(host, STANDARD_SPECS.C, address),
+    probeFromNode(host, STANDARD_SPECS.D, address),
+    probeFromNode(host, STANDARD_SPECS.E, address),
   ]);
   return { A, B, C, D, E };
 }
+
+async function resolveAddresses(host: string): Promise<string[]> {
+  const addresses = new Set<string>();
+  try {
+    for (const address of await resolve4(host)) addresses.add(address);
+  } catch {
+    try {
+      const rows = await lookup(host, { all: true, family: 4 });
+      for (const row of rows) addresses.add(row.address);
+    } catch {
+      // DoH lookup below remains available.
+    }
+  }
+  try {
+    const doh = await resolveIpv4(host);
+    for (const address of doh.addresses) addresses.add(address);
+  } catch {
+    // System DNS answers above remain usable.
+  }
+  return [...addresses].sort().slice(0, MAX_ADDRESSES);
+}
+
+const MAX_ADDRESSES = 32;
+const ADDRESS_CONCURRENCY = 2;
 
 function failedProbeSet(message: string): ProbeSet {
   const failed: ProbeOutcome = { kind: "error", message };

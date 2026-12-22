@@ -10,11 +10,17 @@ class NodeTransport implements ProbeTransport {
   private socket: net.Socket | undefined;
   private iterator: AsyncIterator<Buffer> | undefined;
 
-  constructor(private readonly host: string) {}
+  constructor(
+    private readonly host: string,
+    private readonly address?: string,
+  ) {}
 
   connect(): Promise<void> {
     return new Promise((resolve, reject) => {
-      const socket = net.createConnection({ host: this.host, port: 443 });
+      const socket = net.createConnection({
+        host: this.address ?? this.host,
+        port: 443,
+      });
       this.socket = socket;
       socket.setNoDelay(true);
       socket.once("connect", resolve);
@@ -50,19 +56,21 @@ class NodeTransport implements ProbeTransport {
 export function probeFromNode(
   host: string,
   spec: ProbeSpec,
+  address?: string,
 ): Promise<ProbeOutcome> {
-  return executeProbe(host, spec, () => new NodeTransport(host));
+  return executeProbe(host, spec, () => new NodeTransport(host, address));
 }
 
 export function probeOnceFromNode(
   host: string,
   spec: ProbeSpec,
   timeoutMs = 8000,
+  address?: string,
 ): Promise<ProbeOutcome> {
   return executeProbeOnce(
     host,
     spec,
-    () => new NodeTransport(host),
+    () => new NodeTransport(host, address),
     timeoutMs,
   );
 }

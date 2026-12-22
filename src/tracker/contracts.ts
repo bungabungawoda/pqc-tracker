@@ -1,13 +1,31 @@
-import type { ProbeSet } from "../classify";
+import type { AggregateVerdict } from "../address-results";
+import type { ProbeSet, Verdict } from "../classify";
+import type { BaseTier, Tier } from "../tiers";
+
+export interface TrackerAddressInput {
+  address: string;
+  verdict: Verdict;
+  tier?: BaseTier | null;
+  tls13: boolean;
+  pqc_supported: boolean;
+  selected: Record<keyof ProbeSet, string | null>;
+  error_kind: string | null;
+  latency_ms: number;
+}
+
+export interface TrackerAddressRow extends TrackerAddressInput {
+  tier: BaseTier | null;
+}
 
 export interface TrackerObservationInput {
   target_id: string;
   checked_at: string;
-  verdict: string;
-  tier: number | null;
+  verdict: AggregateVerdict;
+  tier: Tier | null;
   tier_rule_version: string;
   tls13: boolean;
   pqc_supported: boolean;
+  addresses?: TrackerAddressInput[];
   selected: Record<keyof ProbeSet, string | null>;
   probes: ProbeSet;
   error_kind: string | null;
@@ -34,10 +52,11 @@ export interface TrackerObservationRow {
   scheduled_for: string;
   checked_at: string;
   verdict: string;
-  tier: 1 | 2 | 3 | 4 | null;
+  tier: Tier | null;
   tier_rule_version: string;
   tls13: number;
   pqc_supported: number;
+  addresses_json?: string;
   selected_json: string;
   evidence_json: string;
   error_kind: string | null;

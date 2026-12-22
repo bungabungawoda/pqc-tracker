@@ -1,36 +1,34 @@
-export const TIER_RULE_VERSION = "2";
+import {
+  aggregateTier,
+  tierForVerdict,
+  type BaseTier,
+  type Tier,
+} from "../tiers";
 
-export type TrackerTier = 1 | 2 | 3 | 4 | null;
+export const TIER_RULE_VERSION = "3";
 
-export function tierForVerdict(verdict: string): TrackerTier {
-  switch (verdict) {
-    case "pqc_preferred":
-      return 1;
-    case "pqc_order_dependent":
-    case "pqc_supported_not_preferred":
-    case "pqc_supported":
-      return 2;
-    case "classical_only":
-      return 3;
-    case "tls13_unsupported":
-      return 4;
-    case "blocked":
-    case "probe_failed":
-      return null;
-    default:
-      return null;
-  }
-}
+export type TrackerTier = Tier | null;
+
+export { aggregateTier, tierForVerdict };
 
 export function tierLabel(tier: TrackerTier, locale: "zh" | "en") {
   if (tier === 1) return locale === "en" ? "Tier 1" : "第一梯队";
+  if (tier === 1.5) return locale === "en" ? "Tier 1.5" : "1.5 梯队";
   if (tier === 2) return locale === "en" ? "Tier 2" : "第二梯队";
+  if (tier === 2.5) return locale === "en" ? "Tier 2.5" : "2.5 梯队";
   if (tier === 3) return locale === "en" ? "Tier 3" : "第三梯队";
+  if (tier === 3.5) return locale === "en" ? "Tier 3.5" : "3.5 梯队";
   if (tier === 4) return locale === "en" ? "Tier 4" : "第四梯队";
   return locale === "en" ? "Unranked" : "待判定";
 }
 
 export function tierDescription(tier: TrackerTier, locale: "zh" | "en") {
+  if (tier === 1.5 || tier === 2.5 || tier === 3.5) {
+    const best = (tier - 0.5) as BaseTier;
+    return locale === "en"
+      ? `Resolved IPs span multiple tiers; the best result is Tier ${best}.`
+      : `不同 IP 的观测结果混合；最高为${tierLabel(best, locale)}。`;
+  }
   if (tier === 1) {
     return locale === "en"
       ? "Server prefers PQC regardless of client order."
