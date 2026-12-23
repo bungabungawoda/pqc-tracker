@@ -1,6 +1,12 @@
-import { lookup, resolve4 } from "node:dns/promises";
+import { lookup, resolve4, resolve6 } from "node:dns/promises";
 import { mapWithConcurrency } from "../concurrency";
-import { resolveIpv4 } from "../dns";
+import {
+  classifyAddress,
+  compareAddresses,
+  selectBalancedAddresses,
+  type ResolvedAddress,
+} from "../address";
+import { resolveAddresses as resolveDohAddresses } from "../dns";
 import type { ProbeSet } from "../classify";
 import type { ProbeOutcome } from "../types";
 import type { TrackerTarget } from "./model";
@@ -110,24 +116,39 @@ async function probeTargetAddress(
 }
 
 async function resolveAddresses(host: string): Promise<string[]> {
-  const addresses = new Set<string>();
-  try {
-    for (const address of await resolve4(host)) addresses.add(address);
-  } catch {
-    try {
-      const rows = await lookup(host, { all: true, family: 4 });
-      for (const row of rows) addresses.add(row.address);
-    } catch {
-      // DoH lookup below remains available.
+  const addresses = new Map<string, ResolvedAddress>();
+  const add = (value: string) => {
+    const parsed = classifyAddress(value);
+    if (parsed && !addresses.has(parsed.address)) {
+      addresses.set(parsed.address, parsed);
     }
-  }
-  try {
-    const doh = await resolveIpv4(host);
-    for (const address of doh.addresses) addresses.add(address);
-  } catch {
-    // System DNS answers above remain usable.
-  }
-  return [...addresses].sort().slice(0, MAX_ADDRESSES);
+  };
+
+  await Promise.all([
+    resolve4(host)
+      .then((rows) => rows.forEach(add))
+      .catch(() => undefined),
+    resolve6(host)
+      .then((rows) => rows.forEach(add))
+      .catch(() => undefined),
+    lookup(host, { all: true })
+      .then((rows) => rows.forEach((row) => add(row.address)))
+      .catch(() => undefined),
+    resolveDohAddresses(host)
+      .then((result) =>
+        result.addresses.forEach((item) =>
+          addresses.set(item.address, item),
+        ),
+      )
+      .catch(() => undefined),
+  ]);
+
+  const resolved = [...addresses.values()].sort((left, right) =>
+    compareAddresses(left.address, right.address),
+  );
+  return selectBalancedAddresses(resolved, MAX_ADDRESSES).map(
+    (item) => item.address,
+  );
 }
 
 const MAX_ADDRESSES = 32;

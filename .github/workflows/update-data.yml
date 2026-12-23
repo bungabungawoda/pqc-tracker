@@ -8,7 +8,7 @@ on:
     paths:
       - ".github/workflows/update-data.yml"
       - "config/**"
-      - "src/tracker/**"
+      - "src/**"
       - "scripts/tracker/**"
 
 permissions:

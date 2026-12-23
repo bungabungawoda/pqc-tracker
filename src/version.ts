@@ -1,2 +1,2 @@
-export const PROBE_VERSION = "4";
-export const TRACKER_SCANNER_VERSION = "2";
+export const PROBE_VERSION = "5";
+export const TRACKER_SCANNER_VERSION = "3";

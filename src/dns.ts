@@ -1,97 +1,115 @@
+import {
+  classifyAddress,
+  compareAddresses,
+  type ResolvedAddress,
+} from "./address";
+
 export interface ResolvedAddresses {
-  addresses: string[];
+  addresses: ResolvedAddress[];
   resolver: string | null;
   resolvers: string[];
 }
 
 interface DohResolver {
   name: string;
-  url: (host: string) => string;
+  url: (host: string, type: "A" | "AAAA") => string;
   headers?: Record<string, string>;
 }
 
 const DOH_RESOLVERS: DohResolver[] = [
   {
     name: "google",
-    url: (host) =>
-      `https://dns.google/resolve?name=${encodeURIComponent(host)}&type=A`,
+    url: (host, type) =>
+      `https://dns.google/resolve?name=${encodeURIComponent(host)}&type=${type}`,
   },
   {
     name: "cloudflare",
-    url: (host) =>
-      `https://cloudflare-dns.com/dns-query?name=${encodeURIComponent(host)}&type=A`,
+    url: (host, type) =>
+      `https://cloudflare-dns.com/dns-query?name=${encodeURIComponent(host)}&type=${type}`,
     headers: { accept: "application/dns-json" },
   },
   {
     name: "alidns",
-    url: (host) =>
-      `https://dns.alidns.com/resolve?name=${encodeURIComponent(host)}&type=A`,
+    url: (host, type) =>
+      `https://dns.alidns.com/resolve?name=${encodeURIComponent(host)}&type=${type}`,
   },
 ];
 
-const IPV4_RE = /^(?:\d{1,3}\.){3}\d{1,3}$/;
-
-export async function resolveIpv4(
+export async function resolveAddresses(
   host: string,
   fetcher: typeof fetch = fetch,
   resolvers: DohResolver[] = DOH_RESOLVERS,
 ): Promise<ResolvedAddresses> {
   const answers = await Promise.all(
     resolvers.map(async (resolver) => {
-      try {
-        const response = await fetcher(resolver.url(host), {
-          headers: resolver.headers,
-          signal: AbortSignal.timeout(3000),
-        });
-        if (!response.ok) return null;
-        const addresses = parseDohIpv4(await response.json());
-        return addresses.length > 0
-          ? { name: resolver.name, addresses }
-          : null;
-      } catch {
-        return null;
-      }
+      const [ipv4, ipv6] = await Promise.all([
+        queryDoh(fetcher, resolver, host, "A"),
+        queryDoh(fetcher, resolver, host, "AAAA"),
+      ]);
+      const addresses = [...ipv4, ...ipv6];
+      return addresses.length > 0
+        ? { name: resolver.name, addresses }
+        : null;
     }),
   );
 
-  const all = new Set<string>();
+  const unique = new Map<string, ResolvedAddress>();
   const names: string[] = [];
   for (const answer of answers) {
     if (!answer) continue;
     names.push(answer.name);
-    for (const address of answer.addresses) all.add(address);
+    for (const address of answer.addresses) {
+      if (!unique.has(address.address)) {
+        unique.set(address.address, address);
+      }
+    }
   }
-  const addresses = [...all].sort(compareIpv4);
+
   return {
-    addresses,
+    addresses: [...unique.values()].sort((left, right) =>
+      compareAddresses(left.address, right.address),
+    ),
     resolver: names.length > 0 ? names.join(", ") : null,
     resolvers: names,
   };
 }
 
-export function parseDohIpv4(body: unknown): string[] {
+export function parseDohAddresses(body: unknown): ResolvedAddress[] {
   if (!isRecord(body) || !Array.isArray(body.Answer)) return [];
-  const addresses = new Set<string>();
+  const addresses = new Map<string, ResolvedAddress>();
   for (const answer of body.Answer) {
-    if (!isRecord(answer) || answer.type !== 1) continue;
-    if (typeof answer.data !== "string" || !isIpv4(answer.data)) continue;
-    if (answer.data !== "0.0.0.0") addresses.add(answer.data);
+    if (!isRecord(answer) || typeof answer.data !== "string") continue;
+    if (answer.type !== 1 && answer.type !== 28) continue;
+    const parsed = classifyAddress(answer.data);
+    if (!parsed) continue;
+    if (parsed.family === 4 && answer.type !== 1) continue;
+    if (parsed.family === 6 && answer.type !== 28) continue;
+    if (parsed.address === "0.0.0.0" || parsed.address === "::") continue;
+    if (!addresses.has(parsed.address)) {
+      addresses.set(parsed.address, parsed);
+    }
   }
-  return [...addresses].sort(compareIpv4);
+  return [...addresses.values()].sort((left, right) =>
+    compareAddresses(left.address, right.address),
+  );
 }
 
-function isIpv4(value: string): boolean {
-  if (!IPV4_RE.test(value)) return false;
-  return value.split(".").every((part) => Number(part) <= 255);
-}
-
-function compareIpv4(left: string, right: string): number {
-  const a = left.split(".").map(Number);
-  const b = right.split(".").map(Number);
-  for (let index = 0; index < 4; index += 1) {
-    if (a[index] !== b[index]) return a[index] - b[index];
+async function queryDoh(
+  fetcher: typeof fetch,
+  resolver: DohResolver,
+  host: string,
+  type: "A" | "AAAA",
+): Promise<ResolvedAddress[]> {
+  try {
+    const response = await fetcher(resolver.url(host, type), {
+      headers: resolver.headers,
+      signal: AbortSignal.timeout(3000),
+    });
+    if (!response.ok) return [];
+    return parseDohAddresses(await response.json());
+  } catch {
+    return [];
   }
-  return 0;
 }
 
 function isRecord(value: unknown): value is Record<string, unknown> {
