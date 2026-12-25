@@ -18,6 +18,7 @@ concurrency:
   group: pqc-tracker-data
   cancel-in-progress: false
 
+# Config pushes trigger an immediate full refresh when a target comes online.
 jobs:
   update:
     runs-on: ubuntu-latest
