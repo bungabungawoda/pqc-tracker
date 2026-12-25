@@ -421,5 +421,14 @@
     "hostname": "hailuoai.com",
     "category": "domestic-internet",
     "owner": "MiniMax"
+  },
+  {
+    "id": "zipview",
+    "slug": "zipview",
+    "name": "ZipView",
+    "name_en": "ZipView",
+    "hostname": "zipview.app",
+    "category": "international-internet",
+    "owner": "ZipView"
   }
 ]

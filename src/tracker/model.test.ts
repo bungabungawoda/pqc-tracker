@@ -6,7 +6,7 @@ import {
 
 describe("tracker scan targets", () => {
   it("keeps one target per hostname across the scan list", () => {
-    expect(TRACKER_SCAN_TARGETS).toHaveLength(152);
+    expect(TRACKER_SCAN_TARGETS).toHaveLength(153);
     expect(new Set(ALL_TARGETS.map((target) => target.hostname)).size).toBe(
       ALL_TARGETS.length,
     );
